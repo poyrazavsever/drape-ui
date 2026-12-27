@@ -2,7 +2,7 @@
   "$schema": "./docs/v3/release-config.schema.json",
   "schemaVersion": 2,
   "product": "drape-ui",
-  "targetVersion": "3.0.2",
+  "targetVersion": "3.0.3",
   "releaseTagPrefix": "v",
   "repository": "poyrazavsever/drape-ui",
   "registry": {
@@ -36,7 +36,7 @@
     { "version": "3.0.0-beta.1", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-beta.2", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-rc.1", "channel": "rc", "status": "planned" },
-    { "version": "3.0.2", "channel": "stable", "status": "candidate" }
+    { "version": "3.0.3", "channel": "stable", "status": "candidate" }
   ],
   "support": {
     "v2BlockerFixesUntil": "2027-03-31",
