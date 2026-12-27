@@ -1,7 +1,7 @@
 "use client";
 
 import { User, CreditCard, Settings, Keyboard, LogOut, Sparkles, Users } from "lucide-react";
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -14,7 +14,7 @@ import {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function DropdownMenuPage() {
@@ -31,7 +31,7 @@ export default function DropdownMenuPage() {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

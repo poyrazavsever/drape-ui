@@ -15,7 +15,7 @@ export default function FormPage() {
   FormItem,
   FormLabel,
   FormMessage,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <section className="space-y-4">
         <div className="space-y-1">
@@ -37,9 +37,9 @@ import {
   FormItem,
   FormLabel,
   FormMessage,
-} from "poyraz-ui/molecules";
-import { Input } from "poyraz-ui/atoms";
-import { Button } from "poyraz-ui/atoms";
+} from "@drapeui/core/molecules";
+import { Input } from "@drapeui/core/atoms";
+import { Button } from "@drapeui/core/atoms";
 
 const schema = z.object({
   username: z.string().min(2, "Too short"),

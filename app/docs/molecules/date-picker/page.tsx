@@ -1,8 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { DatePicker } from "poyraz-ui/molecules";
-import { Label } from "poyraz-ui/atoms";
+import { DatePicker } from "@drapeui/core/molecules";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 function DatePickerDemo() {
@@ -26,7 +26,7 @@ export default function DatePickerPage() {
     <ComponentPage
       name="Date Picker"
       description="Controlled or uncontrolled date picker with independent selection/open state, clear action and customizable trigger/popover surfaces."
-      importCode={`import { DatePicker } from "poyraz-ui/molecules";`}
+      importCode={`import { DatePicker } from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

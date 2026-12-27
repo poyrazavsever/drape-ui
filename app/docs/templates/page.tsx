@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { Typography } from "poyraz-ui/atoms";
-import { Separator } from "poyraz-ui/atoms";
-import { Badge } from "poyraz-ui/atoms";
-import { Button } from "poyraz-ui/atoms";
+import { Typography } from "@drapeui/core/atoms";
+import { Separator } from "@drapeui/core/atoms";
+import { Badge } from "@drapeui/core/atoms";
+import { Button } from "@drapeui/core/atoms";
 
 const templates = [
   {

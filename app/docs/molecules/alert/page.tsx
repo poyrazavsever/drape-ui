@@ -1,6 +1,6 @@
 "use client";
 
-import { Alert, AlertDescription, AlertTitle } from "poyraz-ui/molecules";
+import { Alert, AlertDescription, AlertTitle } from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function AlertPage() {
@@ -8,7 +8,7 @@ export default function AlertPage() {
     <ComponentPage
       name="Alert"
       description="Contextual notification banners with 5 variants: default, info, success, warning, and destructive."
-      importCode={`import { Alert, AlertTitle, AlertDescription } from "poyraz-ui/molecules";`}
+      importCode={`import { Alert, AlertTitle, AlertDescription } from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="All Variants"

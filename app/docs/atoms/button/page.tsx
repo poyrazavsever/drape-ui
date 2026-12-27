@@ -27,7 +27,7 @@ export default function ButtonPage() {
   ButtonIcon,
   ButtonLabel,
   buttonVariants,
-} from "@/components/ui/button";`}
+} from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Playground"

@@ -9,10 +9,10 @@ import {
   SheetTrigger,
   SheetFooter,
   SheetClose,
-} from "poyraz-ui/molecules";
-import { Button } from "poyraz-ui/atoms";
-import { Input } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+} from "@drapeui/core/molecules";
+import { Button } from "@drapeui/core/atoms";
+import { Input } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function SheetPage() {
@@ -29,7 +29,7 @@ export default function SheetPage() {
   SheetTrigger,
   SheetFooter,
   SheetClose,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Right (Default)"

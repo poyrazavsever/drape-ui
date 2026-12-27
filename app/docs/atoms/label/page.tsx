@@ -1,7 +1,7 @@
 "use client";
 
-import { Label } from "poyraz-ui/atoms";
-import { Input } from "poyraz-ui/atoms";
+import { Label } from "@drapeui/core/atoms";
+import { Input } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function LabelPage() {
@@ -9,7 +9,7 @@ export default function LabelPage() {
     <ComponentPage
       name="Label"
       description="Accessible form label built on Radix Label. Automatically associates with inputs via htmlFor."
-      importCode={`import { Label } from "poyraz-ui/atoms";`}
+      importCode={`import { Label } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Default"

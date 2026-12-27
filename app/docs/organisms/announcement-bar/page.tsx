@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { AnnouncementBar } from "poyraz-ui/organisms";
-import { Button } from "poyraz-ui/atoms";
+import { AnnouncementBar } from "@drapeui/core/organisms";
+import { Button } from "@drapeui/core/atoms";
 import { Megaphone, Sparkles, AlertTriangle } from "lucide-react";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
@@ -18,7 +18,7 @@ export default function AnnouncementBarPage() {
     <ComponentPage
       name="Announcement Bar"
       description="Dismissable top-of-page notification strip. Supports multiple color variants, icons, and action elements."
-      importCode={`import { AnnouncementBar } from "poyraz-ui/organisms";`}
+      importCode={`import { AnnouncementBar } from "@drapeui/core/organisms";`}
     >
       <DemoSection
         title="Default"

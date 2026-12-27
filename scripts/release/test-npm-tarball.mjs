@@ -85,7 +85,7 @@ function packageDependencies(packageManifest, packageSpecifier, registryDependen
   return {
     ...optionalPeers,
     ...registryDependencies,
-    "drape-ui": packageSpecifier,
+    "@drapeui/core": packageSpecifier,
     react: dependencyVersion(packageManifest, "react"),
     "react-dom": dependencyVersion(packageManifest, "react-dom"),
     tailwindcss: dependencyVersion(packageManifest, "tailwindcss"),
@@ -178,7 +178,7 @@ async function createNextFixture({ destination, packageSpecifier, packageManifes
   );
   await writeFile(
     join(destination, "app", "globals.css"),
-    '@import "tailwindcss";\n@import "drape-ui/preset.css";\n',
+    '@import "tailwindcss";\n@import "@drapeui/core/preset.css";\n',
     "utf8",
   );
   await writeFile(
@@ -199,10 +199,10 @@ async function createNextFixture({ destination, packageSpecifier, packageManifes
     [
       '"use client";',
       "",
-      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "drape-ui/atoms";',
-      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "drape-ui/molecules";',
-      'import { Navbar, NavbarBrand, NavbarMain } from "drape-ui/organisms";',
-      'import { poyrazThemes } from "drape-ui/themes";',
+      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "@drapeui/core/atoms";',
+      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@drapeui/core/molecules";',
+      'import { Navbar, NavbarBrand, NavbarMain } from "@drapeui/core/organisms";',
+      'import { poyrazThemes } from "@drapeui/core/themes";',
       'import { Button as RegistryButton } from "@/components/ui/atoms/button";',
       "",
       "const packageButtonProps: ButtonProps = { variant: 'soft', effect: 'shine', radius: 'lg' };",
@@ -291,16 +291,16 @@ async function createViteFixture({ destination, packageSpecifier, packageManifes
   });
   await writeFile(
     join(destination, "src", "style.css"),
-    '@import "tailwindcss";\n@import "drape-ui/preset.css";\n',
+    '@import "tailwindcss";\n@import "@drapeui/core/preset.css";\n',
     "utf8",
   );
   await writeFile(
     join(destination, "src", "main.tsx"),
     [
       'import { createRoot } from "react-dom/client";',
-      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "drape-ui/atoms";',
-      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "drape-ui/molecules";',
-      'import { poyrazThemes } from "drape-ui/themes";',
+      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "@drapeui/core/atoms";',
+      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@drapeui/core/molecules";',
+      'import { poyrazThemes } from "@drapeui/core/themes";',
       'import { Button as RegistryButton } from "@/components/ui/atoms/button";',
       'import "./style.css";',
       "",

@@ -1,7 +1,7 @@
 "use client";
 
 import { CalendarIcon, Smile, Calculator, User, CreditCard, Settings } from "lucide-react";
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 import {
   CommandPalette,
   CommandPaletteTrigger,
@@ -12,7 +12,7 @@ import {
   CommandPaletteItem,
   CommandPaletteSeparator,
   CommandPaletteFooter,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function CommandPalettePage() {
@@ -31,7 +31,7 @@ export default function CommandPalettePage() {
   CommandPaletteEmpty,
   CommandPaletteSeparator,
   CommandPaletteFooter,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

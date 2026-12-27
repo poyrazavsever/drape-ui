@@ -5,13 +5,13 @@
  *
  * ```css
  * @import "tailwindcss";
- * @import "drape-ui/preset.css";
+ * @import "@drapeui/core/preset.css";
  * ```
  *
- * Works standalone (light mode) or with drape-switcher for multi-theme support.
+ * Works standalone (light mode) or with @drapeui/switcher for multi-theme support.
  */
 
-/* Scan drape-ui dist files so Tailwind generates the utility classes used by components */
+/* Scan @drapeui/core dist files so Tailwind generates the utility classes used by components */
 @source "../dist";
 
 /* @poyraz-tokens:start */

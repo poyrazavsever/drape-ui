@@ -1,7 +1,7 @@
 "use client";
 
 import { toast } from "sonner";
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function SonnerPage() {
@@ -9,7 +9,7 @@ export default function SonnerPage() {
     <ComponentPage
       name="Sonner (Toast)"
       description="Semantic animated toast system powered by Sonner, with solid, soft and glass surfaces plus native promise/swipe states."
-      importCode={`import { Toaster } from "poyraz-ui/molecules";
+      importCode={`import { Toaster } from "@drapeui/core/molecules";
 import { toast } from "sonner";
 
 // Place <Toaster /> once in your layout

@@ -1,7 +1,7 @@
 "use client";
 
-import { RadioGroup, RadioGroupItem } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { RadioGroup, RadioGroupItem } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 export function RadioDemo() {
   return (

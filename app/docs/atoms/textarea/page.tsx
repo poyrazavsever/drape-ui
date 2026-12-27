@@ -9,7 +9,7 @@ export default function TextareaPage() {
     <ComponentPage
       name="Textarea"
       description="Multi-line field with default, soft and glass surfaces, semantic invalid state and customizable radius."
-      importCode={`import { Textarea } from "poyraz-ui/atoms";`}
+      importCode={`import { Textarea } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Default"

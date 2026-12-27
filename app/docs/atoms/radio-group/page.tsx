@@ -1,7 +1,7 @@
 "use client";
 
-import { RadioGroup, RadioGroupItem } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { RadioGroup, RadioGroupItem } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function RadioGroupPage() {
@@ -9,7 +9,7 @@ export default function RadioGroupPage() {
     <ComponentPage
       name="Radio Group"
       description="A set of mutually exclusive options built on Radix Radio Group. Only one option can be selected at a time."
-      importCode={`import { RadioGroup, RadioGroupItem } from "poyraz-ui/atoms";`}
+      importCode={`import { RadioGroup, RadioGroupItem } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Default"

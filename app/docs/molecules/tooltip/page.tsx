@@ -1,7 +1,7 @@
 "use client";
 
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "poyraz-ui/molecules";
-import { Button } from "poyraz-ui/atoms";
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@drapeui/core/molecules";
+import { Button } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function TooltipPage() {
@@ -14,7 +14,7 @@ export default function TooltipPage() {
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

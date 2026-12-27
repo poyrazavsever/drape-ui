@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 
 /**
- * drape-ui init — Interactive setup wizard
+ * @drapeui/core init — Interactive setup wizard
  *
  * Usage:
- *   npx drape-ui init
- *   npx drape-ui init --mode package
- *   npx drape-ui init --mode registry
- *   npx drape-ui init --css ./src/app/globals.css
+ *   npx @drapeui/core init
+ *   npx @drapeui/core init --mode package
+ *   npx @drapeui/core init --mode registry
+ *   npx @drapeui/core init --css ./src/app/globals.css
  */
 
 import { createInterface } from "node:readline";
@@ -99,7 +99,7 @@ function detectCssFile() {
 
 /* ── Preset import snippet ────────────────────────────────────────── */
 
-const PRESET_IMPORT = `@import "drape-ui/preset.css";`;
+const PRESET_IMPORT = `@import "@drapeui/core/preset.css";`;
 
 function ensurePresetImport(cssPath) {
   const fullPath = resolve(process.cwd(), cssPath);
@@ -109,7 +109,7 @@ function ensurePresetImport(cssPath) {
   }
 
   const content = readFileSync(fullPath, "utf-8");
-  if (content.includes("drape-ui/preset.css")) {
+  if (content.includes("@drapeui/core/preset.css")) {
     console.log(dim(`  ↳ preset.css already imported in ${cssPath}`));
     return true;
   }
@@ -135,7 +135,7 @@ function generateThemeFile(outputPath) {
   const fullPath = resolve(process.cwd(), outputPath);
   mkdirSync(dirname(fullPath), { recursive: true });
 
-  const content = `export { drapeThemes } from "drape-ui/themes";\n`;
+  const content = `export { drapeThemes } from "@drapeui/core/themes";\n`;
 
   writeFileSync(fullPath, content, "utf-8");
   console.log(green(`  ✓ Created ${outputPath}`));
@@ -149,7 +149,7 @@ function printLayoutSnippet() {
   console.log("");
   console.log(dim("  ┌─────────────────────────────────────────────────────────┐"));
   console.log(
-    `  ${dim("│")} ${cyan('import { ThemeProvider } from "drape-switcher";')}      ${dim("│")}`,
+    `  ${dim("│")} ${cyan('import { ThemeProvider } from "@drapeui/switcher";')}      ${dim("│")}`,
   );
   console.log(
     `  ${dim("│")} ${cyan('import { drapeThemes } from "@/lib/themes";')}           ${dim("│")}`,
@@ -185,7 +185,7 @@ function printRegistrySetup() {
   console.log(cyan("  pnpm dlx shadcn@latest add @poyraz/button"));
   console.log("");
   console.log(
-    dim("  Registry mode does not add drape-ui/preset.css or package theme imports automatically."),
+    dim("  Registry mode does not add @drapeui/core/preset.css or package theme imports automatically."),
   );
   console.log(dim("  Installed files are consumer-owned; review diffs before overwriting them."));
 }
@@ -200,7 +200,7 @@ async function main() {
     await init(args);
   } else {
     console.log(red(`  Unknown command: ${command}`));
-    console.log(dim("  Usage: npx drape-ui init"));
+    console.log(dim("  Usage: npx @drapeui/core init"));
     process.exit(1);
   }
 }
@@ -249,11 +249,11 @@ async function init(args) {
   console.log(bold("  Step 1: Preset CSS"));
   ensurePresetImport(cssPath);
 
-  // 3. Ask about drape-switcher
+  // 3. Ask about @drapeui/switcher
   console.log("");
   console.log(bold("  Step 2: Theme Switching"));
   const wantThemes = await confirm(
-    "  Would you like to set up drape-switcher for dark mode/multi-theme support?",
+    "  Would you like to set up @drapeui/switcher for dark mode/multi-theme support?",
   );
 
   if (wantThemes) {
@@ -265,20 +265,20 @@ async function init(args) {
     printLayoutSnippet();
 
     // Remind to install
-    console.log(bold("  Don't forget to install drape-switcher:"));
-    console.log(cyan("  npm install drape-switcher"));
+    console.log(bold("  Don't forget to install @drapeui/switcher:"));
+    console.log(cyan("  npm install @drapeui/switcher"));
     console.log("");
   } else {
     console.log(dim("  ↳ Skipped. Drape UI works standalone in light mode by default."));
-    console.log(dim("  ↳ You can add drape-switcher later by running this command again."));
+    console.log(dim("  ↳ You can add @drapeui/switcher later by running this command again."));
     console.log("");
   }
 
   // 4. Done
   console.log(green(bold("  ✓ Setup complete!")));
   console.log("");
-  console.log(dim("  Package install: pnpm add drape-ui@3"));
-  console.log(dim("  Own the source: npx drape-ui@3 init --mode registry"));
+  console.log(dim("  Package install: pnpm add @drapeui/core@3"));
+  console.log(dim("  Own the source: npx @drapeui/core@3 init --mode registry"));
   console.log(dim("  Docs: https://drapeui.com/docs/installation"));
   console.log(dim("  Help: https://drapeui.com/docs/troubleshooting"));
   console.log("");
