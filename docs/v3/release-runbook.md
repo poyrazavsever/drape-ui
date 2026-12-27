@@ -20,7 +20,7 @@ Do not change `package.json` to a target version during ordinary feature work. S
 version only in the reviewed release commit:
 
 - Prerelease: `3.0.0-rc.1` → npm `next`.
-- Stable: `3.0.2` → npm `latest`.
+- Stable: `3.0.3` → npm `latest`.
 - Legacy fallback: declared `2.1.x` → npm `legacy-v2`.
 
 Release preflight rejects a package version that does not exactly match the requested release.
@@ -44,7 +44,7 @@ Before the version bump commit, the same pipeline can be exercised without weake
 protected stable gate:
 
 ```bash
-pnpm release:verify -- --version=3.0.2 --channel=stable --diagnostic --allow-dirty
+pnpm release:verify -- --version=3.0.3 --channel=stable --diagnostic --allow-dirty
 ```
 
 ## Artifact Review
@@ -76,9 +76,9 @@ Required stable order:
 3. Smoke production docs and registry endpoints.
 4. Run artifact review mode on the exact master SHA.
 5. Approve the protected `v3-production` environment.
-6. Publish `drape-ui@3.0.2` to npm `latest` from the reviewed artifact.
+6. Publish `@drapeui/core@3.0.3` to npm `latest` from the reviewed artifact.
 7. Add `legacy-v2` to the declared final V2 version.
-8. Create immutable `v3.0.2` tag and GitHub Release.
+8. Create immutable `v3.0.3` tag and GitHub Release.
 9. Run npm package and production registry post-release smoke.
 
 Never run local `npm publish` for stable. The protected workflow must publish the reviewed
@@ -106,9 +106,9 @@ leave `registry.json` pointing to missing item payloads.
 
 ## Post-release
 
-1. Verify `npm view drape-ui@3.0.2 version` and npm `latest`.
+1. Verify `npm view @drapeui/core@3.0.3 version` and npm `latest`.
 2. Verify npm `legacy-v2` points to the declared V2 version.
-3. Install `drape-ui@3.0.2` in one clean Next.js and one clean Vite project.
+3. Install `@drapeui/core@3.0.3` in one clean Next.js and one clean Vite project.
 4. Install `@poyraz/button` from the production namespace.
 5. Verify the release tag points to the reviewed master commit.
 6. Verify checksums against the GitHub artifact.

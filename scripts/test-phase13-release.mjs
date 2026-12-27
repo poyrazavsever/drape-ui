@@ -17,7 +17,7 @@ const preflight = await runReleasePreflight({
   allowDirty: true,
 });
 
-assert.equal(preflight.tag, "v3.0.2");
+assert.equal(preflight.tag, "v3.0.3");
 assert.ok(preflight.registryItems >= 71);
 assert.equal(preflight.packageVersion, config.targetVersion);
 assert.equal(preflight.packageVersionReady, true);
@@ -34,7 +34,7 @@ assert.equal(config.npm.maintenanceTag, "legacy-v2");
 assert.equal(config.npm.legacyVersion, "2.1.0");
 assert.deepEqual(
   config.milestones.map((milestone) => milestone.version),
-  ["3.0.0-alpha.1", "3.0.0-alpha.2", "3.0.0-beta.1", "3.0.0-beta.2", "3.0.0-rc.1", "3.0.2"],
+  ["3.0.0-alpha.1", "3.0.0-alpha.2", "3.0.0-beta.1", "3.0.0-beta.2", "3.0.0-rc.1", "3.0.3"],
 );
 
 const workflow = await readFile(".github/workflows/release.yml", "utf8");

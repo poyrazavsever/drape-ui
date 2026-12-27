@@ -1,6 +1,6 @@
 {
   "name": "@drapeui/core",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "React components for Tailwind CSS v4 with typed package exports, theme presets and a shadcn-compatible source registry.",
   "author": "Poyraz Avsever",
   "license": "MIT",
@@ -195,9 +195,6 @@
     "zod": ">=3"
   },
   "peerDependenciesMeta": {
-    "react-hook-form": {
-      "optional": true
-    },
     "@hookform/resolvers": {
       "optional": true
     },
