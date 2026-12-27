@@ -43,8 +43,8 @@ export function ProjectCard() {
 
 ### Choose an import
 
-| Path                  | What it contains                                  |
-| --------------------- | ------------------------------------------------- |
+| Path                       | What it contains                                  |
+| -------------------------- | ------------------------------------------------- |
 | `@drapeui/core`            | Component exports and the `cn` class helper       |
 | `@drapeui/core/atoms`      | Buttons, fields, typography, badges and cards     |
 | `@drapeui/core/molecules`  | Dialogs, tabs and other composed controls         |

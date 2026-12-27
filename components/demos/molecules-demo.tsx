@@ -22,7 +22,12 @@ import { Input } from "@drapeui/core/atoms";
 import { Label } from "@drapeui/core/atoms";
 import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";
 import { Alert, AlertDescription, AlertTitle } from "@drapeui/core/molecules";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@drapeui/core/molecules";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@drapeui/core/molecules";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 import {
   Breadcrumb,

@@ -1,6 +1,11 @@
 "use client";
 
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@drapeui/core/molecules";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function AccordionPage() {

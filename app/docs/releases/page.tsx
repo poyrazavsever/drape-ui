@@ -16,7 +16,9 @@ export default function ReleasesPage() {
     <article className="space-y-12">
       <header className="max-w-3xl space-y-4">
         <p className="text-xs font-semibold uppercase text-primary">Release</p>
-        <h1 className="text-3xl font-bold text-foreground">Drape UI v{releaseConfig.targetVersion}</h1>
+        <h1 className="text-3xl font-bold text-foreground">
+          Drape UI v{releaseConfig.targetVersion}
+        </h1>
         <p className="text-base leading-7 text-muted-foreground">
           Install @drapeui/core for versioned updates or use the source registry to customize
           individual components in your project.

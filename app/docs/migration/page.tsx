@@ -78,7 +78,8 @@ export default function MigrationPage() {
         <div className="space-y-3 border border-border bg-surface p-5">
           <h2 className="text-poyraz-title font-semibold">Npm package upgrade</h2>
           <p className="text-sm text-muted-foreground">
-            Replace <code>poyraz-ui</code> with <code>@drapeui/core</code> in dependencies, imports and CSS.
+            Replace <code>poyraz-ui</code> with <code>@drapeui/core</code> in dependencies, imports
+            and CSS.
           </p>
           <CodeBlock lang="bash" code="pnpm add @drapeui/core@3" />
         </div>

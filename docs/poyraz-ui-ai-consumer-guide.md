@@ -16,6 +16,7 @@ Eğer bu dokümanı bir AI’a vereceksen, aşağıdaki bölümü prompt’un ba
 Bu projede UI için @drapeui/core kullan.
 
 Kurallar:
+
 - React componentleri için `@drapeui/core/atoms`, `@drapeui/core/molecules`, `@drapeui/core/organisms` import path’lerini kullan.
 - Global CSS’e `@import "@drapeui/core/preset.css";` eklenmiş kabul et; ekli değilse ekle.
 - Gereksiz custom CSS yazma. Önce component variantlarını, radius/size/surface/appearance/effect prop’larını ve Tailwind utility classlarını kullan.
@@ -320,7 +321,7 @@ import { Button, ButtonIcon, ButtonLabel } from "@drapeui/core/atoms";
   <ButtonIcon>
     <ArrowRightIcon />
   </ButtonIcon>
-</Button>
+</Button>;
 ```
 
 Not:
@@ -535,12 +536,8 @@ Kullanım:
     <CardTitle>Başlık</CardTitle>
     <CardDescription>Açıklama metni</CardDescription>
   </CardHeader>
-  <CardContent>
-    İçerik
-  </CardContent>
-  <CardFooter>
-    Footer
-  </CardFooter>
+  <CardContent>İçerik</CardContent>
+  <CardFooter>Footer</CardFooter>
 </Card>
 ```
 
@@ -1160,12 +1157,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import {
-  Tooltip,
-  TooltipTrigger,
-  TooltipContent,
-  TooltipProvider,
-} from "@drapeui/core/molecules";
+import { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1174,7 +1166,9 @@ Kullanım:
 <TooltipProvider>
   <Tooltip>
     <TooltipTrigger asChild>
-      <Button size="icon" aria-label="Ayarlar">⚙</Button>
+      <Button size="icon" aria-label="Ayarlar">
+        ⚙
+      </Button>
     </TooltipTrigger>
     <TooltipContent side="bottom" surface="soft" radius="sm">
       Ayarlar
@@ -1621,7 +1615,9 @@ Kullanım:
       <PaginationPrevious href="?page=1" />
     </PaginationItem>
     <PaginationItem>
-      <PaginationLink href="?page=2" isActive>2</PaginationLink>
+      <PaginationLink href="?page=2" isActive>
+        2
+      </PaginationLink>
     </PaginationItem>
     <PaginationItem>
       <PaginationEllipsis />
@@ -1883,12 +1879,7 @@ Yatay haber/post listeleri için:
 Dashboard metrikleri için:
 
 ```tsx
-<StatsCard
-  label="Aktif kullanıcı"
-  value="24.6K"
-  trend="up"
-  trendValue="+12%"
-/>
+<StatsCard label="Aktif kullanıcı" value="24.6K" trend="up" trendValue="+12%" />
 ```
 
 #### TestimonialCard
@@ -1924,12 +1915,7 @@ Fiyatlandırma:
 E-commerce ürün kartı:
 
 ```tsx
-<ProductCard
-  title="Headphones"
-  price="$99"
-  image="/headphone.png"
-  rating={4.8}
-/>
+<ProductCard title="Headphones" price="$99" image="/headphone.png" rating={4.8} />
 ```
 
 #### StarRating
@@ -2245,7 +2231,7 @@ const columns: DataTableColumnDef<User>[] = [
   pageSize={10}
   surface="solid"
   radius="md"
-/>
+/>;
 ```
 
 DataTable props özeti:
@@ -2385,7 +2371,7 @@ import { StatsCard } from "@drapeui/core/molecules";
   <StatsCard label="Users" value="24,680" trend="up" trendValue="+8.2%" />
   <StatsCard label="Errors" value="12" trend="down" trendValue="-2.1%" />
   <StatsCard label="Conversion" value="3.46%" trend="neutral" />
-</div>
+</div>;
 ```
 
 ### 13.3. Settings form
@@ -2409,7 +2395,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@drapeui/core/atoms";
     </div>
     <Button effect="swap">Kaydet</Button>
   </CardContent>
-</Card>
+</Card>;
 ```
 
 ### 13.4. Global search with Command Palette
@@ -2441,7 +2427,7 @@ import { Button } from "@drapeui/core/atoms";
       </CommandPaletteGroup>
     </CommandPaletteList>
   </CommandPaletteContent>
-</CommandPalette>
+</CommandPalette>;
 ```
 
 ---
@@ -2466,36 +2452,36 @@ AI şu kurallara uymalı:
 
 Kullanıcı şunu isterse:
 
-| İstek | Kullanılacak component |
-| --- | --- |
-| Birincil aksiyon | `Button variant="default"` |
-| İkincil aksiyon | `Button variant="secondary"` veya `outline` |
-| Icon button | `Button size="icon"` |
-| Sayfa başlığı | `Typography variant="h1"` veya `h2` |
-| Vurgulu kelime | `TextEffect` |
-| Form input | `Input`, `Textarea`, `Form` |
-| Telefon/URL/şifre | `PhoneInput`, `UrlInput`, `PasswordInput` |
-| Küçük durum etiketi | `Badge` |
-| İçerik yüzeyi | `Card` |
-| Glass panel | `Card variant="glass"` veya `GlassCard` |
-| Dropdown aksiyon menüsü | `DropdownMenu` |
-| Küçük floating panel | `Popover` |
-| Tooltip açıklama | `Tooltip` |
-| Büyük overlay/modal | `Dialog` veya `Modal` |
-| Yan panel | `Sheet` |
-| Mobil bottom drawer | `Drawer` |
-| Global search | `CommandPalette` |
-| Segmented nav | `Tabs` |
-| Dashboard tablo | `DataTable` |
-| App navbar | `Navbar` |
-| Dashboard sidebar | `Sidebar` |
-| Site footer | `Footer` |
-| Duyuru barı | `AnnouncementBar` |
-| Blog kartı | `ArticleCard` veya `NewsCard` |
-| Proje kartı | `ImageCard` |
-| Metrik kartı | `StatsCard` |
-| Referans kartı | `TestimonialCard` |
-| Fiyatlandırma | `PricingCard` veya `PricingPlanCard` |
+| İstek                   | Kullanılacak component                      |
+| ----------------------- | ------------------------------------------- |
+| Birincil aksiyon        | `Button variant="default"`                  |
+| İkincil aksiyon         | `Button variant="secondary"` veya `outline` |
+| Icon button             | `Button size="icon"`                        |
+| Sayfa başlığı           | `Typography variant="h1"` veya `h2`         |
+| Vurgulu kelime          | `TextEffect`                                |
+| Form input              | `Input`, `Textarea`, `Form`                 |
+| Telefon/URL/şifre       | `PhoneInput`, `UrlInput`, `PasswordInput`   |
+| Küçük durum etiketi     | `Badge`                                     |
+| İçerik yüzeyi           | `Card`                                      |
+| Glass panel             | `Card variant="glass"` veya `GlassCard`     |
+| Dropdown aksiyon menüsü | `DropdownMenu`                              |
+| Küçük floating panel    | `Popover`                                   |
+| Tooltip açıklama        | `Tooltip`                                   |
+| Büyük overlay/modal     | `Dialog` veya `Modal`                       |
+| Yan panel               | `Sheet`                                     |
+| Mobil bottom drawer     | `Drawer`                                    |
+| Global search           | `CommandPalette`                            |
+| Segmented nav           | `Tabs`                                      |
+| Dashboard tablo         | `DataTable`                                 |
+| App navbar              | `Navbar`                                    |
+| Dashboard sidebar       | `Sidebar`                                   |
+| Site footer             | `Footer`                                    |
+| Duyuru barı             | `AnnouncementBar`                           |
+| Blog kartı              | `ArticleCard` veya `NewsCard`               |
+| Proje kartı             | `ImageCard`                                 |
+| Metrik kartı            | `StatsCard`                                 |
+| Referans kartı          | `TestimonialCard`                           |
+| Fiyatlandırma           | `PricingCard` veya `PricingPlanCard`        |
 
 ---
 
@@ -2523,29 +2509,35 @@ Aşağıdaki prompt’u başka bir projede AI’a verebilirsin:
 Bu projede @drapeui/core kullanarak UI geliştir.
 
 Kurulum:
+
 - Eğer yoksa `@drapeui/core@3` kur.
 - Global CSS içinde `@import "@drapeui/core/preset.css";` olduğundan emin ol.
 
 Import:
+
 - Atoms: `@drapeui/core/atoms`
 - Molecules: `@drapeui/core/molecules`
 - Organisms: `@drapeui/core/organisms`
 
 Tasarım dili:
+
 - Minimal, soft, hafif rounded, clean border, gölgesiz veya çok düşük gölgeli.
 - Semantic token kullan: `bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`, `bg-card`, `text-primary`.
 - Gereksiz custom CSS yazma.
 
 Button:
+
 - CTA butonlarında `effect="swap"` kullan.
 - `ButtonLabel` ve `ButtonIcon` kullan.
 - Icon-only buttonlarda aria-label ekle.
 
 Form:
+
 - Input için `Input`, `Textarea`, `PhoneInput`, `UrlInput`, `PasswordInput`, `SearchInput` kullan.
 - Form validation varsa `Form`, `FormField`, `FormItem`, `FormLabel`, `FormControl`, `FormMessage` kullan.
 
 Overlay:
+
 - Dropdown için `DropdownMenu`
 - Dialog/modal için `Dialog` veya `Modal`
 - Yan panel için `Sheet`
@@ -2553,6 +2545,7 @@ Overlay:
 - Global search için `CommandPalette`
 
 Layout:
+
 - Navbar için `Navbar`
 - Sidebar için `Sidebar`
 - Footer için `Footer`
@@ -2569,7 +2562,14 @@ Her componenti erişilebilir ve responsive kur.
 ```tsx
 import "@drapeui/core/preset.css";
 
-import { Button, ButtonIcon, ButtonLabel, Card, CardContent, Typography } from "@drapeui/core/atoms";
+import {
+  Button,
+  ButtonIcon,
+  ButtonLabel,
+  Card,
+  CardContent,
+  Typography,
+} from "@drapeui/core/atoms";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 
 export default function Page() {
@@ -2721,4 +2721,3 @@ Başka projede @drapeui/core kullanırken AI şu checklist’i uygulamalı:
 - [ ] Gereksiz custom CSS yazılmadı mı?
 - [ ] Responsive grid/stack davranışı tanımlı mı?
 - [ ] Keyboard/focus erişilebilirliği korunuyor mu?
-
