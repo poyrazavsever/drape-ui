@@ -40,7 +40,7 @@
         "tarball"
       ],
       "properties": {
-        "package": { "const": "drape-ui" },
+        "package": { "const": "@drapeui/core" },
         "role": { "const": "primary-v3-runtime" },
         "expectedMajor": { "const": 3 },
         "legacyVersion": { "type": "string", "pattern": "^2\\.\\d+\\.\\d+$" },

@@ -15,7 +15,7 @@
     "smokeItems": ["poyraz-theme", "poyraz-utils", "button", "dialog", "navbar"]
   },
   "npm": {
-    "package": "drape-ui",
+    "package": "@drapeui/core",
     "role": "primary-v3-runtime",
     "expectedMajor": 3,
     "legacyVersion": "2.1.0",

@@ -8,7 +8,7 @@ import {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function PaginationPage() {
@@ -24,7 +24,7 @@ export default function PaginationPage() {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

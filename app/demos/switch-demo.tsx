@@ -1,7 +1,7 @@
 "use client";
 
-import { Switch } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Switch } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 export function SwitchDemo() {
   return (

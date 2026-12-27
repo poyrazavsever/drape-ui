@@ -1,9 +1,9 @@
 "use client";
 
 import { CalendarIcon } from "lucide-react";
-import { Button } from "poyraz-ui/atoms";
-import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";
-import { HoverCard, HoverCardContent, HoverCardTrigger } from "poyraz-ui/molecules";
+import { Button } from "@drapeui/core/atoms";
+import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";
+import { HoverCard, HoverCardContent, HoverCardTrigger } from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function HoverCardPage() {
@@ -15,7 +15,7 @@ export default function HoverCardPage() {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="User Profile"

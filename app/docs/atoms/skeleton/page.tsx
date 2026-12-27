@@ -1,6 +1,6 @@
 "use client";
 
-import { Skeleton } from "poyraz-ui/atoms";
+import { Skeleton } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function SkeletonPage() {
@@ -8,7 +8,7 @@ export default function SkeletonPage() {
     <ComponentPage
       name="Skeleton"
       description="Loading placeholder with pulsing animation. Use to indicate content is being loaded."
-      importCode={`import { Skeleton } from "poyraz-ui/atoms";`}
+      importCode={`import { Skeleton } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Basic"

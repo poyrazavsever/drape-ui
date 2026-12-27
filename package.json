@@ -1,5 +1,5 @@
 {
-  "name": "drape-ui",
+  "name": "@drapeui/core",
   "version": "3.0.2",
   "description": "React components for Tailwind CSS v4 with typed package exports, theme presets and a shadcn-compatible source registry.",
   "author": "Poyraz Avsever",
@@ -186,13 +186,13 @@
   },
   "peerDependencies": {
     "@hookform/resolvers": ">=3",
+    "@drapeui/switcher": ">=1",
     "mermaid": ">=11",
     "react": ">=18",
     "react-dom": ">=18",
     "react-hook-form": ">=7",
     "tailwindcss": ">=4",
-    "zod": ">=3",
-    "drape-switcher": ">=1"
+    "zod": ">=3"
   },
   "peerDependenciesMeta": {
     "react-hook-form": {
@@ -207,7 +207,7 @@
     "mermaid": {
       "optional": true
     },
-    "drape-switcher": {
+    "@drapeui/switcher": {
       "optional": true
     }
   },
@@ -255,13 +255,14 @@
     "axe-core": "^4.12.1",
     "eslint": "^9.39.2",
     "eslint-config-next": "^16.0.10",
+    "highlight.js": "11.11.1",
     "jsdom": "^29.1.1",
     "mermaid": "^11.12.3",
-    "next": "16.0.10",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "prettier": "^3.9.5",
-    "react": "19.2.1",
-    "react-dom": "19.2.1",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-hook-form": "^7.71.1",
     "shadcn": "^4.13.0",
     "shiki": "^4.0.1",

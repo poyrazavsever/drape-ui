@@ -18,7 +18,7 @@ const config = await readJson("release.config.json");
 assert.equal(config.schemaVersion, 2);
 assert.equal(config.product, "drape-ui");
 assert.equal(config.targetVersion, "3.0.2");
-assert.equal(config.npm.package, "drape-ui");
+assert.equal(config.npm.package, "@drapeui/core");
 assert.equal(config.npm.role, "primary-v3-runtime");
 assert.equal(config.npm.expectedMajor, 3);
 assert.equal(config.npm.publishV3Package, true);

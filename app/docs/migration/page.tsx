@@ -89,7 +89,7 @@ export default function MigrationPage() {
           <p className="text-sm text-muted-foreground">
             Keep supported package imports and move the application to the V3 runtime package.
           </p>
-          <CodeBlock lang="bash" code="pnpm add poyraz-ui@3" />
+          <CodeBlock lang="bash" code="pnpm add @drapeui/core@3" />
         </div>
         <div className="space-y-3 border border-border bg-surface p-5">
           <h2 className="text-poyraz-title font-semibold">Own the source</h2>
@@ -227,7 +227,7 @@ pnpm migration:codemod --write -- src app components`}
           Stable V2 reference <ArrowRight className="size-4" />
         </Link>
         <a
-          href="https://github.com/poyrazavsever/poyraz-ui/blob/v3/docs/v3/migration-v2-to-v3.md"
+          href="https://github.com/poyrazavsever/drape-ui/blob/master/docs/v3/migration-v2-to-v3.md"
           className="inline-flex items-center gap-2 no-underline"
         >
           Full migration guide <ExternalLink className="size-4" />

@@ -49,7 +49,7 @@ function Logo({
   href,
   interactive = true,
   radius = "lg",
-  src = typeof __DRAPE_LOGO__ === "string" ? __DRAPE_LOGO__ : "/logo/logo.jpeg",
+  src = typeof __DRAPE_LOGO__ === "string" ? __DRAPE_LOGO__ : "/brand/ui.svg",
   style,
   width = 48,
   ...props

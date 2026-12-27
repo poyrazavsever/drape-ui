@@ -7,11 +7,11 @@ import {
   CardDescription,
   CardContent,
   CardFooter,
-} from "poyraz-ui/atoms";
-import { Button } from "poyraz-ui/atoms";
-import { Badge } from "poyraz-ui/atoms";
-import { Avatar, AvatarFallback, AvatarImage } from "poyraz-ui/atoms";
-import { Separator } from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
+import { Button } from "@drapeui/core/atoms";
+import { Badge } from "@drapeui/core/atoms";
+import { Avatar, AvatarFallback, AvatarImage } from "@drapeui/core/atoms";
+import { Separator } from "@drapeui/core/atoms";
 
 // ═══════════════════════════════════════════════════════════════
 // 1. BLOG POST CARD — elevated variant, horizontal on md+

@@ -9,11 +9,11 @@
  * node scripts/generate-theme-tokens.mjs
  * ```
  *
- * Use the themes with drape-switcher's ThemeProvider:
+ * Use the themes with @drapeui/switcher's ThemeProvider:
  *
  * ```tsx
- * import { ThemeProvider } from "drape-switcher";
- * import { drapeThemes } from "drape-ui/themes";
+ * import { ThemeProvider } from "@drapeui/switcher";
+ * import { drapeThemes } from "@drapeui/core/themes";
  *
  * <ThemeProvider themes={drapeThemes}>
  *   <App />

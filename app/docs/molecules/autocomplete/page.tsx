@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Autocomplete, type AutocompleteOption } from "poyraz-ui/molecules";
+import { Autocomplete, type AutocompleteOption } from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 const fruits: AutocompleteOption[] = [
@@ -90,7 +90,7 @@ export default function AutocompletePage() {
     <ComponentPage
       name="Autocomplete"
       description="A searchable combobox / typeahead component. Supports single and multi-select, grouped options, free-form input, and keyboard navigation."
-      importCode={`import { Autocomplete } from "poyraz-ui/molecules";`}
+      importCode={`import { Autocomplete } from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Single Select"

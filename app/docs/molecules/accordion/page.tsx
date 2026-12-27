@@ -1,6 +1,6 @@
 "use client";
 
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "poyraz-ui/molecules";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function AccordionPage() {
@@ -13,7 +13,7 @@ export default function AccordionPage() {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Single (Collapsible)"

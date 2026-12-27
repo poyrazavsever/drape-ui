@@ -29,7 +29,7 @@ export default function FormFieldsPage() {
   PhoneInput,
   PasswordInput,
   UrlInput,
-} from "poyraz-ui/atoms";`}
+} from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Number Input"

@@ -7,7 +7,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function BreadcrumbPage_() {
@@ -22,7 +22,7 @@ export default function BreadcrumbPage_() {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

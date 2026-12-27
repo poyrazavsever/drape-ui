@@ -1,7 +1,7 @@
 "use client";
 
-import { Checkbox } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Checkbox } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function CheckboxPage() {
@@ -9,7 +9,7 @@ export default function CheckboxPage() {
     <ComponentPage
       name="Checkbox"
       description="A boolean toggle control built on Radix Checkbox with the brutalist dashed-border square style."
-      importCode={`import { Checkbox } from "poyraz-ui/atoms";`}
+      importCode={`import { Checkbox } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Default"

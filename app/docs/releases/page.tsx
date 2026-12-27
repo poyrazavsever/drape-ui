@@ -16,9 +16,9 @@ export default function ReleasesPage() {
     <article className="space-y-12">
       <header className="max-w-3xl space-y-4">
         <p className="text-xs font-semibold uppercase text-primary">Release</p>
-        <h1 className="text-3xl font-bold text-foreground">Poyraz UI v3.0.0</h1>
+        <h1 className="text-3xl font-bold text-foreground">Drape UI v{releaseConfig.targetVersion}</h1>
         <p className="text-base leading-7 text-muted-foreground">
-          V3 is the stable candidate for the Poyraz npm runtime package and source registry. Package
+          V3 is the stable candidate for the Drape UI npm runtime package and source registry. Package
           consumers receive semver updates; registry consumers install and own only the component
           source they want to customize.
         </p>
@@ -102,7 +102,7 @@ export default function ReleasesPage() {
             </Link>
             <Link
               className="inline-flex items-center gap-1 text-primary hover:underline"
-              href="https://github.com/poyrazavsever/poyraz-ui/releases"
+              href="https://github.com/poyrazavsever/drape-ui/releases"
               target="_blank"
             >
               GitHub releases <ExternalLink className="size-3.5" />

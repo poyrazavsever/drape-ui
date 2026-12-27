@@ -11,7 +11,7 @@ import {
   PatternZigzag,
   PatternDashedGrid,
   PatternRadial,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 function PatternPreview({ children, label }: { children: React.ReactNode; label: string }) {
@@ -41,7 +41,7 @@ export default function BgPatternsPage() {
   PatternZigzag,
   PatternDashedGrid,
   PatternRadial,
-} from "poyraz-ui/atoms";`}
+} from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="All Patterns"

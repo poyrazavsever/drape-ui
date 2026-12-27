@@ -1,6 +1,6 @@
 "use client";
 
-import { Separator } from "poyraz-ui/atoms";
+import { Separator } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function SeparatorPage() {
@@ -8,7 +8,7 @@ export default function SeparatorPage() {
     <ComponentPage
       name="Separator"
       description="Visual divider between content sections. Supports horizontal and vertical orientation."
-      importCode={`import { Separator } from "poyraz-ui/atoms";`}
+      importCode={`import { Separator } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Horizontal"

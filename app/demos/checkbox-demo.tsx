@@ -1,7 +1,7 @@
 "use client";
 
-import { Checkbox } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Checkbox } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 export function CheckboxDemo() {
   return (
