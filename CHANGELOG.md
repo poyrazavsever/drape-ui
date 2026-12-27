@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.0.0] - Unreleased
+
+### Changed
+
+Form and Mermaid have their own import paths, so apps that don't use them no longer install or bundle their packages.
+
+- Import `Form`, `FormItem`, `FormLabel`, `FormControl`, `FormDescription`, `FormMessage`, `FormField` and `useFormField` from `@drapeui/core/form`, and install `react-hook-form`.
+- Import `Mermaid` from `@drapeui/core/mermaid`, and install `mermaid`.
+- `@drapeui/core` and `@drapeui/core/molecules` no longer export them.
+- `zod` and `@hookform/resolvers` are no longer peers. The package never imported them.
+
 ## [3.0.3] - 2026-12-27
 
 - Require the React Hook Form peer imported by the root entry point so clean npm installs can load the package.

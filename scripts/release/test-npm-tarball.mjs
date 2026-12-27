@@ -69,13 +69,7 @@ function postcssConfig() {
 }
 
 function packageDependencies(packageManifest, packageSpecifier, registryDependencies, extra = {}) {
-  const requiredPeers = new Set([
-    "react",
-    "react-dom",
-    "tailwindcss",
-    "react-hook-form",
-    "mermaid",
-  ]);
+  const requiredPeers = new Set(["react", "react-dom", "tailwindcss"]);
   const optionalPeers = Object.fromEntries(
     Object.entries(packageManifest.peerDependencies ?? {})
       .filter(([name]) => requiredPeers.has(name))

@@ -255,8 +255,8 @@ export default function InstallationPage() {
         </div>
 
         <Typography variant="muted">
-          The CLI wizard (<code className="text-xs">npx @drapeui/core@3 init --mode package</code>) can
-          scaffold this configuration automatically.
+          The CLI wizard (<code className="text-xs">npx @drapeui/core@3 init --mode package</code>)
+          can scaffold this configuration automatically.
         </Typography>
       </section>
 

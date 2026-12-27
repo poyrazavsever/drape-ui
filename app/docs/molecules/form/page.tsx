@@ -15,7 +15,7 @@ export default function FormPage() {
   FormItem,
   FormLabel,
   FormMessage,
-} from "@drapeui/core/molecules";`}
+} from "@drapeui/core/form";`}
     >
       <section className="space-y-4">
         <div className="space-y-1">
@@ -37,7 +37,7 @@ import {
   FormItem,
   FormLabel,
   FormMessage,
-} from "@drapeui/core/molecules";
+} from "@drapeui/core/form";
 import { Input } from "@drapeui/core/atoms";
 import { Button } from "@drapeui/core/atoms";
 

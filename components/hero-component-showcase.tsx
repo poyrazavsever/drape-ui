@@ -76,15 +76,9 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-  Form,
-  FormControl,
-  FormField,
-  FormItem,
-  FormLabel,
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-  Mermaid,
   Modal,
   ModalClose,
   ModalContent,
@@ -125,6 +119,8 @@ import {
   TooltipTrigger,
   toast,
 } from "poyraz-ui/molecules";
+import { Form, FormControl, FormField, FormItem, FormLabel } from "@drapeui/core/form";
+import { Mermaid } from "@drapeui/core/mermaid";
 
 const HERO_COMPONENT_ROWS = [
   ["Avatar", "Badge", "Bg Pattern", "Button", "Card", "Checkbox", "Form Fields"],

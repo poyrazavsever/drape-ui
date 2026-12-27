@@ -63,7 +63,7 @@ export default function MermaidPage() {
     <ComponentPage
       name="Mermaid"
       description="Client-only Mermaid renderer with dynamic import, semantic light/dark theme resolution and soft, minimal or technical diagram styles."
-      importCode={`import { Mermaid } from "@drapeui/core/molecules";`}
+      importCode={`import { Mermaid } from "@drapeui/core/mermaid";`}
     >
       <DemoSection
         title="Flowchart"

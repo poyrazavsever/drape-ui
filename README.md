@@ -43,14 +43,16 @@ export function ProjectCard() {
 
 ### Choose an import
 
-| Path                  | What it contains                                  |
-| --------------------- | ------------------------------------------------- |
-| `@drapeui/core`            | Component exports and the `cn` class helper       |
-| `@drapeui/core/atoms`      | Buttons, fields, typography, badges and cards     |
-| `@drapeui/core/molecules`  | Dialogs, tabs and other composed controls         |
-| `@drapeui/core/organisms`  | Navigation, sidebars and page sections            |
-| `@drapeui/core/themes`     | Theme tokens and the Drape Switcher configuration |
-| `@drapeui/core/preset.css` | Tailwind sources, variables and styles            |
+| Path                       | What it contains                                            |
+| -------------------------- | ----------------------------------------------------------- |
+| `@drapeui/core`            | Component exports and the `cn` class helper                 |
+| `@drapeui/core/atoms`      | Buttons, fields, typography, badges and cards               |
+| `@drapeui/core/molecules`  | Dialogs, tabs and other composed controls                   |
+| `@drapeui/core/form`       | Form fields for React Hook Form (install `react-hook-form`) |
+| `@drapeui/core/mermaid`    | Mermaid diagrams (install `mermaid`)                        |
+| `@drapeui/core/organisms`  | Navigation, sidebars and page sections                      |
+| `@drapeui/core/themes`     | Theme tokens and the Drape Switcher configuration           |
+| `@drapeui/core/preset.css` | Tailwind sources, variables and styles                      |
 
 ### Switch themes
 
@@ -77,7 +79,7 @@ Run `npx @drapeui/core init --mode registry` for the shadcn registry setup. Use 
 
 ### Moving from Poyraz UI
 
-Replace `poyraz-ui` with `@drapeui/core` in package imports and CSS, including subpaths. Existing `--poyraz-*` customizations and theme exports remain available. Use `drapeThemes` for the Switcher provider and `drapeLightTheme.variables` or `drapeDarkTheme.variables` to inspect raw token values.
+Replace `poyraz-ui` with `@drapeui/core` in package imports and CSS, including subpaths. Form components now come from `@drapeui/core/form` and `Mermaid` from `@drapeui/core/mermaid`. Existing `--poyraz-*` customizations and theme exports remain available. Use `drapeThemes` for the Switcher provider and `drapeLightTheme.variables` or `drapeDarkTheme.variables` to inspect raw token values.
 
 ## Build locally
 

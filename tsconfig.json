@@ -22,6 +22,8 @@
       "@drapeui/core": ["./src/index"],
       "@drapeui/core/atoms": ["./src/atoms/index"],
       "@drapeui/core/molecules": ["./src/molecules/index"],
+      "@drapeui/core/form": ["./src/form/index"],
+      "@drapeui/core/mermaid": ["./src/mermaid/index"],
       "@drapeui/core/organisms": ["./src/organisms/index"],
       "@drapeui/core/themes": ["./src/themes/index"],
       "poyraz-ui": ["./src/index"],

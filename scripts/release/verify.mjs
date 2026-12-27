@@ -6,7 +6,7 @@ import { buildReleaseArtifacts } from "./build-artifacts.mjs";
 import { parseArguments, runReleasePreflight } from "./release-lib.mjs";
 
 const args = parseArguments(process.argv.slice(2));
-const version = String(args.version ?? "3.0.3");
+const version = String(args.version ?? "4.0.0");
 const channel = String(args.channel ?? "stable");
 const allowDirty = args["allow-dirty"] === true;
 const diagnostic = args.diagnostic === true;

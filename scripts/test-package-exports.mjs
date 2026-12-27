@@ -10,6 +10,8 @@ const packageExports = [
   "@drapeui/core/atoms",
   "@drapeui/core/molecules",
   "@drapeui/core/organisms",
+  "@drapeui/core/form",
+  "@drapeui/core/mermaid",
   "@drapeui/core/themes",
 ];
 const require = createRequire(import.meta.url);

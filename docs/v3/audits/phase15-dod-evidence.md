@@ -16,6 +16,8 @@ aşağıdaki component satırlarında bağlanır.
 | `poyraz-ui/atoms`      | `./dist/atoms/index.js`     | `./dist/atoms/index.cjs`     | `./dist/atoms/index.d.ts`     | `test:package-exports` |
 | `poyraz-ui/molecules`  | `./dist/molecules/index.js` | `./dist/molecules/index.cjs` | `./dist/molecules/index.d.ts` | `test:package-exports` |
 | `poyraz-ui/organisms`  | `./dist/organisms/index.js` | `./dist/organisms/index.cjs` | `./dist/organisms/index.d.ts` | `test:package-exports` |
+| `poyraz-ui/form`       | `./dist/form/index.js`      | `./dist/form/index.cjs`      | `./dist/form/index.d.ts`      | `test:package-exports` |
+| `poyraz-ui/mermaid`    | `./dist/mermaid/index.js`   | `./dist/mermaid/index.cjs`   | `./dist/mermaid/index.d.ts`   | `test:package-exports` |
 | `poyraz-ui/preset.css` | CSS asset                   | CSS asset                    | N/A                           | `test:package-exports` |
 | `poyraz-ui/themes`     | `./dist/themes/index.js`    | `./dist/themes/index.cjs`    | `./dist/themes/index.d.ts`    | `test:package-exports` |
 

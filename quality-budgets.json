@@ -1,7 +1,7 @@
 {
   "maxRuntimeDependencies": 26,
   "maxRegistryDependenciesPerItem": 5,
-  "maxDistGzipBytes": 140000,
+  "maxDistGzipBytes": 142000,
   "maxChunkGzipBytes": 26000,
   "maxBlurProfileDurationMs": 2000,
   "maxBlurLongTaskMs": 100

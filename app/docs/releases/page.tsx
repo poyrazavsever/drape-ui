@@ -16,11 +16,13 @@ export default function ReleasesPage() {
     <article className="space-y-12">
       <header className="max-w-3xl space-y-4">
         <p className="text-xs font-semibold uppercase text-primary">Release</p>
-        <h1 className="text-3xl font-bold text-foreground">Drape UI v{releaseConfig.targetVersion}</h1>
+        <h1 className="text-3xl font-bold text-foreground">
+          Drape UI v{releaseConfig.targetVersion}
+        </h1>
         <p className="text-base leading-7 text-muted-foreground">
-          V3 is the stable candidate for the Drape UI npm runtime package and source registry. Package
-          consumers receive semver updates; registry consumers install and own only the component
-          source they want to customize.
+          This is the stable candidate for the Drape UI npm runtime package and source registry.
+          Package consumers receive semver updates; registry consumers install and own only the
+          component source they want to customize.
         </p>
         <div className="flex flex-wrap items-center gap-3 text-sm">
           <span className="inline-flex items-center gap-2 border border-warning/40 bg-warning-muted px-3 py-1.5 font-medium text-warning-muted-foreground">

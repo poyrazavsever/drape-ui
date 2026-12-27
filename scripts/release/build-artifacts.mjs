@@ -179,7 +179,7 @@ export async function buildReleaseArtifacts({
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const args = parseArguments(process.argv.slice(2));
   const result = await buildReleaseArtifacts({
-    version: String(args.version ?? "3.0.3"),
+    version: String(args.version ?? "4.0.0"),
     channel: String(args.channel ?? "stable"),
     outputDirectory: String(args.output ?? "release-artifacts"),
   });

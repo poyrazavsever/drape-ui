@@ -42,7 +42,7 @@
       "properties": {
         "package": { "const": "@drapeui/core" },
         "role": { "const": "primary-v3-runtime" },
-        "expectedMajor": { "const": 3 },
+        "expectedMajor": { "const": 4 },
         "legacyVersion": { "type": "string", "pattern": "^2\\.\\d+\\.\\d+$" },
         "maintenanceTag": { "const": "legacy-v2" },
         "prereleaseTag": { "const": "next" },

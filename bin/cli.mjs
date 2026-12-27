@@ -185,7 +185,9 @@ function printRegistrySetup() {
   console.log(cyan("  pnpm dlx shadcn@latest add @poyraz/button"));
   console.log("");
   console.log(
-    dim("  Registry mode does not add @drapeui/core/preset.css or package theme imports automatically."),
+    dim(
+      "  Registry mode does not add @drapeui/core/preset.css or package theme imports automatically.",
+    ),
   );
   console.log(dim("  Installed files are consumer-owned; review diffs before overwriting them."));
 }

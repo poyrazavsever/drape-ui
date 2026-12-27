@@ -1,6 +1,6 @@
 {
   "name": "@drapeui/core",
-  "version": "3.0.3",
+  "version": "4.0.0",
   "description": "React components for Tailwind CSS v4 with typed package exports, theme presets and a shadcn-compatible source registry.",
   "author": "Poyraz Avsever",
   "license": "MIT",
@@ -72,6 +72,26 @@
       "require": {
         "types": "./dist/organisms/index.d.cts",
         "default": "./dist/organisms/index.cjs"
+      }
+    },
+    "./form": {
+      "import": {
+        "types": "./dist/form/index.d.ts",
+        "default": "./dist/form/index.js"
+      },
+      "require": {
+        "types": "./dist/form/index.d.cts",
+        "default": "./dist/form/index.cjs"
+      }
+    },
+    "./mermaid": {
+      "import": {
+        "types": "./dist/mermaid/index.d.ts",
+        "default": "./dist/mermaid/index.js"
+      },
+      "require": {
+        "types": "./dist/mermaid/index.d.cts",
+        "default": "./dist/mermaid/index.cjs"
       }
     },
     "./preset.css": "./src/preset.css",
@@ -185,26 +205,21 @@
     "prepublishOnly": "pnpm build:lib && pnpm typecheck:lib && pnpm test:package-exports && pnpm pack:dry-run"
   },
   "peerDependencies": {
-    "@hookform/resolvers": ">=3",
     "@drapeui/switcher": ">=1",
     "mermaid": ">=11",
     "react": ">=18",
     "react-dom": ">=18",
     "react-hook-form": ">=7",
-    "tailwindcss": ">=4",
-    "zod": ">=3"
+    "tailwindcss": ">=4"
   },
   "peerDependenciesMeta": {
-    "@hookform/resolvers": {
-      "optional": true
-    },
-    "zod": {
-      "optional": true
-    },
     "mermaid": {
       "optional": true
     },
     "@drapeui/switcher": {
+      "optional": true
+    },
+    "react-hook-form": {
       "optional": true
     }
   },

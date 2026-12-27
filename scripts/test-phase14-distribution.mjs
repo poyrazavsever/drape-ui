@@ -17,13 +17,14 @@ import {
 const config = await readJson("release.config.json");
 const manifestPeers = await readJson("package.json");
 assert.ok(manifestPeers.peerDependencies["react-hook-form"]);
-assert.ok(!manifestPeers.peerDependenciesMeta?.["react-hook-form"]?.optional);
+assert.ok(manifestPeers.peerDependenciesMeta?.["react-hook-form"]?.optional);
+assert.ok(manifestPeers.peerDependenciesMeta?.mermaid?.optional);
 assert.equal(config.schemaVersion, 2);
 assert.equal(config.product, "drape-ui");
-assert.equal(config.targetVersion, "3.0.3");
+assert.equal(config.targetVersion, "4.0.0");
 assert.equal(config.npm.package, "@drapeui/core");
 assert.equal(config.npm.role, "primary-v3-runtime");
-assert.equal(config.npm.expectedMajor, 3);
+assert.equal(config.npm.expectedMajor, 4);
 assert.equal(config.npm.publishV3Package, true);
 assert.equal(config.npm.publishWorkflowReady, true);
 assert.equal(config.npm.versionPolicy, "release-commit");
@@ -34,7 +35,7 @@ assert.equal(distTagForChannel(config, "stable"), "latest");
 assert.equal(distTagForChannel(config, "rc"), "next");
 
 assert.equal(
-  assertReleaseRequest(config, { version: "3.0.3", channel: "stable" }).status,
+  assertReleaseRequest(config, { version: "4.0.0", channel: "stable" }).status,
   "candidate",
 );
 assert.equal(
@@ -42,7 +43,7 @@ assert.equal(
   "planned",
 );
 assert.throws(
-  () => assertReleaseRequest(config, { version: "3.0.3", channel: "rc" }),
+  () => assertReleaseRequest(config, { version: "4.0.0", channel: "rc" }),
   /belongs to stable/,
 );
 
@@ -74,7 +75,7 @@ try {
   });
   const manifest = JSON.parse(await readFile(join(temporaryRoot, "release.json"), "utf8"));
   assert.equal(manifest.product, "drape-ui");
-  assert.equal(manifest.npm.targetVersion, "3.0.3");
+  assert.equal(manifest.npm.targetVersion, "4.0.0");
   assert.equal(manifest.npm.role, "primary-v3-runtime");
   assert.equal(manifest.npm.distTag, "latest");
   assert.equal(manifest.npm.publishV3Package, true);
