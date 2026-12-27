@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "Poyraz Soft Glass",
   "version": 1,
-  "description": "Canonical design-token source for the Poyraz UI light and dark themes.",
+  "description": "Canonical design-token source for the Drape UI light and dark themes.",
   "primitives": {
     "brandRed": {
       "50": "#fef2f2",

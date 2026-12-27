@@ -85,7 +85,7 @@ function packageDependencies(packageManifest, packageSpecifier, registryDependen
   return {
     ...optionalPeers,
     ...registryDependencies,
-    "poyraz-ui": packageSpecifier,
+    "drape-ui": packageSpecifier,
     react: dependencyVersion(packageManifest, "react"),
     "react-dom": dependencyVersion(packageManifest, "react-dom"),
     tailwindcss: dependencyVersion(packageManifest, "tailwindcss"),
@@ -110,7 +110,7 @@ async function createNextFixture({ destination, packageSpecifier, packageManifes
   const installed = await prepareRegistry(destination);
   await mkdir(join(destination, "app"), { recursive: true });
   await writeJson(join(destination, "package.json"), {
-    name: "poyraz-ui-tarball-next-smoke",
+    name: "drape-ui-tarball-next-smoke",
     private: true,
     scripts: {
       typecheck: "tsc --noEmit",
@@ -178,7 +178,7 @@ async function createNextFixture({ destination, packageSpecifier, packageManifes
   );
   await writeFile(
     join(destination, "app", "globals.css"),
-    '@import "tailwindcss";\n@import "poyraz-ui/preset.css";\n',
+    '@import "tailwindcss";\n@import "drape-ui/preset.css";\n',
     "utf8",
   );
   await writeFile(
@@ -199,10 +199,10 @@ async function createNextFixture({ destination, packageSpecifier, packageManifes
     [
       '"use client";',
       "",
-      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "poyraz-ui/atoms";',
-      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "poyraz-ui/molecules";',
-      'import { Navbar, NavbarBrand, NavbarMain } from "poyraz-ui/organisms";',
-      'import { poyrazThemes } from "poyraz-ui/themes";',
+      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "drape-ui/atoms";',
+      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "drape-ui/molecules";',
+      'import { Navbar, NavbarBrand, NavbarMain } from "drape-ui/organisms";',
+      'import { poyrazThemes } from "drape-ui/themes";',
       'import { Button as RegistryButton } from "@/components/ui/atoms/button";',
       "",
       "const packageButtonProps: ButtonProps = { variant: 'soft', effect: 'shine', radius: 'lg' };",
@@ -229,7 +229,7 @@ async function createViteFixture({ destination, packageSpecifier, packageManifes
   const installed = await prepareRegistry(destination);
   await mkdir(join(destination, "src"), { recursive: true });
   await writeJson(join(destination, "package.json"), {
-    name: "poyraz-ui-tarball-vite-smoke",
+    name: "drape-ui-tarball-vite-smoke",
     private: true,
     type: "module",
     scripts: {
@@ -252,7 +252,7 @@ async function createViteFixture({ destination, packageSpecifier, packageManifes
   await writeFile(join(destination, "postcss.config.mjs"), postcssConfig(), "utf8");
   await writeFile(
     join(destination, "index.html"),
-    '<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Poyraz UI tarball smoke</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>\n',
+    '<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Drape UI tarball smoke</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>\n',
     "utf8",
   );
   await writeFile(
@@ -291,16 +291,16 @@ async function createViteFixture({ destination, packageSpecifier, packageManifes
   });
   await writeFile(
     join(destination, "src", "style.css"),
-    '@import "tailwindcss";\n@import "poyraz-ui/preset.css";\n',
+    '@import "tailwindcss";\n@import "drape-ui/preset.css";\n',
     "utf8",
   );
   await writeFile(
     join(destination, "src", "main.tsx"),
     [
       'import { createRoot } from "react-dom/client";',
-      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "poyraz-ui/atoms";',
-      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "poyraz-ui/molecules";',
-      'import { poyrazThemes } from "poyraz-ui/themes";',
+      'import { Button as PackageButton, buttonVariants, type ButtonProps } from "drape-ui/atoms";',
+      'import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "drape-ui/molecules";',
+      'import { poyrazThemes } from "drape-ui/themes";',
       'import { Button as RegistryButton } from "@/components/ui/atoms/button";',
       'import "./style.css";',
       "",
@@ -327,7 +327,7 @@ async function createViteFixture({ destination, packageSpecifier, packageManifes
 
 async function smokeFixture(name, destination) {
   runPnpm(["install", "--frozen-lockfile=false"], destination);
-  runPnpm(["exec", "poyraz-ui", "init", "--mode", "registry"], destination);
+  runPnpm(["exec", "drape-ui", "init", "--mode", "registry"], destination);
   runPnpm(["run", "typecheck"], destination);
   runPnpm(["run", "build"], destination);
   console.log(`${name} tarball install, CLI, typecheck and production build passed.`);
@@ -341,7 +341,7 @@ async function sha256(path) {
 
 const args = parseArguments(process.argv.slice(2));
 const packageManifest = await readJson("package.json");
-const temporaryRoot = await mkdtemp(join(tmpdir(), "poyraz-ui-tarball-smoke-"));
+const temporaryRoot = await mkdtemp(join(tmpdir(), "drape-ui-tarball-smoke-"));
 const keep = args.keep === true;
 
 try {

@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.2] - Unreleased
+
+- Rename the package and CLI to `drape-ui` and embed the Drape UI mark in the packaged Logo component.
+- Add the `drapeThemes` configuration for `drape-switcher` while retaining the existing theme exports.
+
 ## [3.0.0-rc.1] - Unreleased
 
 ### Added

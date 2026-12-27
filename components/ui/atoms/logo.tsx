@@ -38,15 +38,18 @@ export interface LogoProps
   alt?: string;
 }
 
+// The library embeds its icon. Source consumers can supply their own public asset.
+declare const __DRAPE_LOGO__: string;
+
 function Logo({
-  alt = "Poyraz Logo",
+  alt = "Drape UI",
   className,
   effect = "shine",
   height = 48,
   href,
   interactive = true,
   radius = "lg",
-  src = "/logo/logo.jpeg",
+  src = typeof __DRAPE_LOGO__ === "string" ? __DRAPE_LOGO__ : "/logo/logo.jpeg",
   style,
   width = 48,
   ...props

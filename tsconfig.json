@@ -19,6 +19,11 @@
     ],
     "paths": {
       "@/*": ["./*"],
+      "drape-ui": ["./src/index"],
+      "drape-ui/atoms": ["./src/atoms/index"],
+      "drape-ui/molecules": ["./src/molecules/index"],
+      "drape-ui/organisms": ["./src/organisms/index"],
+      "drape-ui/themes": ["./src/themes/index"],
       "poyraz-ui": ["./src/index"],
       "poyraz-ui/atoms": ["./src/atoms/index"],
       "poyraz-ui/molecules": ["./src/molecules/index"],
