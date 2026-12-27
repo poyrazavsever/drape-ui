@@ -1,26 +1,28 @@
 {
-  "name": "poyraz-ui",
+  "name": "drape-ui",
   "version": "3.0.2",
-  "description": "Soft glass React component system with npm package imports and a shadcn-compatible source registry",
+  "description": "React components for Tailwind CSS v4 with typed package exports, theme presets and a shadcn-compatible source registry.",
   "author": "Poyraz Avsever",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/poyrazavsever/poyraz-ui.git"
+    "url": "git+https://github.com/poyrazavsever/drape-ui.git"
   },
-  "homepage": "https://ui.poyrazavsever.com",
+  "homepage": "https://drapeui.com",
   "keywords": [
-    "ui",
-    "components",
-    "minimal",
+    "drape",
+    "drape-ui",
     "react",
-    "nextjs",
+    "typescript",
+    "ui-kit",
+    "component-library",
+    "design-system",
     "tailwindcss",
     "radix-ui",
     "shadcn",
     "registry",
     "glassmorphism",
-    "design-system"
+    "nextjs"
   ],
   "packageManager": "pnpm@11.5.1",
   "engines": {
@@ -85,7 +87,7 @@
     }
   },
   "bin": {
-    "poyraz-ui": "bin/cli.mjs"
+    "drape-ui": "bin/cli.mjs"
   },
   "files": [
     "dist",
@@ -93,7 +95,8 @@
     "bin",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "brand"
   ],
   "sideEffects": [
     "*.css",
@@ -187,9 +190,9 @@
     "react": ">=18",
     "react-dom": ">=18",
     "react-hook-form": ">=7",
-    "reactive-switcher": ">=1",
     "tailwindcss": ">=4",
-    "zod": ">=3"
+    "zod": ">=3",
+    "drape-switcher": ">=1"
   },
   "peerDependenciesMeta": {
     "react-hook-form": {
@@ -201,10 +204,10 @@
     "zod": {
       "optional": true
     },
-    "reactive-switcher": {
+    "mermaid": {
       "optional": true
     },
-    "mermaid": {
+    "drape-switcher": {
       "optional": true
     }
   },
@@ -235,15 +238,18 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
+    "@babel/core": "7.29.7",
     "@hookform/resolvers": "^5.2.2",
     "@playwright/test": "^1.61.1",
     "@tailwindcss/postcss": "^4",
+    "@testing-library/dom": "10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
     "@types/node": "^20",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "@typescript-eslint/parser": "8.63.0",
     "@vitejs/plugin-react": "^6.0.3",
     "@vitest/coverage-v8": "^4.1.10",
     "axe-core": "^4.12.1",
@@ -265,5 +271,8 @@
     "vite": "^8.1.4",
     "vitest": "^4.1.10",
     "zod": "^4.3.6"
+  },
+  "bugs": {
+    "url": "https://github.com/poyrazavsever/drape-ui/issues"
   }
 }

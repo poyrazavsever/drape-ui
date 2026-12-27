@@ -6,11 +6,11 @@ import { join } from "node:path";
 import { createRequire } from "node:module";
 
 const packageExports = [
-  "poyraz-ui",
-  "poyraz-ui/atoms",
-  "poyraz-ui/molecules",
-  "poyraz-ui/organisms",
-  "poyraz-ui/themes",
+  "drape-ui",
+  "drape-ui/atoms",
+  "drape-ui/molecules",
+  "drape-ui/organisms",
+  "drape-ui/themes",
 ];
 const require = createRequire(import.meta.url);
 
@@ -20,7 +20,7 @@ for (const specifier of packageExports) {
   if (Object.keys(esm).length === 0) throw new Error(`${specifier} has no ESM exports`);
   if (Object.keys(cjs).length === 0) throw new Error(`${specifier} has no CJS exports`);
 }
-require.resolve("poyraz-ui/preset.css");
+require.resolve("drape-ui/preset.css");
 
 const temporaryRoot = await mkdtemp(join(process.cwd(), ".phase15-package-exports-"));
 try {

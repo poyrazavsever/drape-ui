@@ -1,5 +1,5 @@
 /**
- * Poyraz UI — Default Theme Configurations
+ * Drape UI — Default Theme Configurations
  *
  * `src/theme-tokens.json` is the canonical source for both these runtime
  * theme objects and the generated declarations in `src/preset.css`.
@@ -9,13 +9,13 @@
  * node scripts/generate-theme-tokens.mjs
  * ```
  *
- * Use the themes with reactive-switcher's ThemeProvider:
+ * Use the themes with drape-switcher's ThemeProvider:
  *
  * ```tsx
- * import { ThemeProvider } from "reactive-switcher";
- * import { poyrazLightTheme, poyrazDarkTheme } from "poyraz-ui/themes";
+ * import { ThemeProvider } from "drape-switcher";
+ * import { drapeThemes } from "drape-ui/themes";
  *
- * <ThemeProvider themes={[poyrazLightTheme, poyrazDarkTheme]}>
+ * <ThemeProvider themes={drapeThemes}>
  *   <App />
  * </ThemeProvider>
  * ```
@@ -102,3 +102,15 @@ export const poyrazDarkTheme: PoyrazTheme = {
 };
 
 export const poyrazThemes: PoyrazTheme[] = [poyrazLightTheme, poyrazDarkTheme];
+
+/** The preset supplies tokens through :root and .dark. Switcher controls the class. */
+export const drapeThemes = {
+  light: { name: "light", type: "light", colors: {} },
+  dark: { name: "dark", type: "dark", colors: {} },
+} as const;
+
+export {
+  poyrazThemeTokens as drapeThemeTokens,
+  poyrazLightTheme as drapeLightTheme,
+  poyrazDarkTheme as drapeDarkTheme,
+};

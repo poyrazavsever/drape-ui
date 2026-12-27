@@ -44,8 +44,9 @@ for (const effect of [
 requireText("primary font token", preset, "--poyraz-font-primary");
 requireText("secondary font token", preset, "--poyraz-font-secondary");
 requireText("reduced text motion", preset, '[data-poyraz-motion="reduced"] .poyraz-text-shimmer');
-requireText("seamless shimmer start", preset, "0%, 14%");
-requireText("seamless shimmer rest", preset, "72%, 100%");
+const normalizedPreset = preset.replace(/\s+/g, " ");
+requireText("seamless shimmer start", normalizedPreset, "0%, 14%");
+requireText("seamless shimmer rest", normalizedPreset, "72%, 100%");
 if (preset.includes(".poyraz-text-outline:hover"))
   failures.push("text effect: outline must remain stable on hover");
 

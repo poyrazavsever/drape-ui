@@ -16,9 +16,9 @@ import {
 
 const config = await readJson("release.config.json");
 assert.equal(config.schemaVersion, 2);
-assert.equal(config.product, "poyraz-ui");
-assert.equal(config.targetVersion, "3.0.0");
-assert.equal(config.npm.package, "poyraz-ui");
+assert.equal(config.product, "drape-ui");
+assert.equal(config.targetVersion, "3.0.2");
+assert.equal(config.npm.package, "drape-ui");
 assert.equal(config.npm.role, "primary-v3-runtime");
 assert.equal(config.npm.expectedMajor, 3);
 assert.equal(config.npm.publishV3Package, true);
@@ -31,7 +31,7 @@ assert.equal(distTagForChannel(config, "stable"), "latest");
 assert.equal(distTagForChannel(config, "rc"), "next");
 
 assert.equal(
-  assertReleaseRequest(config, { version: "3.0.0", channel: "stable" }).status,
+  assertReleaseRequest(config, { version: "3.0.2", channel: "stable" }).status,
   "candidate",
 );
 assert.equal(
@@ -39,7 +39,7 @@ assert.equal(
   "planned",
 );
 assert.throws(
-  () => assertReleaseRequest(config, { version: "3.0.0", channel: "rc" }),
+  () => assertReleaseRequest(config, { version: "3.0.2", channel: "rc" }),
   /belongs to stable/,
 );
 
@@ -70,8 +70,8 @@ try {
     includePackReport: false,
   });
   const manifest = JSON.parse(await readFile(join(temporaryRoot, "release.json"), "utf8"));
-  assert.equal(manifest.product, "poyraz-ui");
-  assert.equal(manifest.npm.targetVersion, "3.0.0");
+  assert.equal(manifest.product, "drape-ui");
+  assert.equal(manifest.npm.targetVersion, "3.0.2");
   assert.equal(manifest.npm.role, "primary-v3-runtime");
   assert.equal(manifest.npm.distTag, "latest");
   assert.equal(manifest.npm.publishV3Package, true);
@@ -83,7 +83,7 @@ try {
 }
 
 const activeContracts = {
-  "docs/v3/release-runbook.md": ["poyraz-ui@3.x", "source registry", "release-commit"],
+  "docs/v3/release-runbook.md": ["drape-ui@3.x", "source registry", "release-commit"],
   "docs/v3/releases/v3.0.0.md": ["Npm runtime package", "Own the source"],
   "docs/v3/migration-v2-to-v3.md": ["Npm package upgrade", "Own component source"],
   "README.md": ["Npm package", "Own the source"],

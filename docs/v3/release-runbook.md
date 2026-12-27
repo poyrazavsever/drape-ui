@@ -2,9 +2,9 @@
 
 ## Product Boundary
 
-Poyraz UI V3 is released through two official channels from the same reviewed source commit:
+Drape UI V3 is released through two official channels from the same reviewed source commit:
 
-1. `poyraz-ui@3.x` npm runtime package for package imports and semver updates.
+1. `drape-ui@3.x` npm runtime package for package imports and semver updates.
 2. The `@poyraz/*` source registry for consumer-owned component source.
 
 ADR-0003 supersedes the registry-only package policy. The final V2 package remains available
@@ -20,7 +20,7 @@ Do not change `package.json` to a target version during ordinary feature work. S
 version only in the reviewed release commit:
 
 - Prerelease: `3.0.0-rc.1` → npm `next`.
-- Stable: `3.0.0` → npm `latest`.
+- Stable: `3.0.2` → npm `latest`.
 - Legacy fallback: declared `2.1.x` → npm `legacy-v2`.
 
 Release preflight rejects a package version that does not exactly match the requested release.
@@ -44,7 +44,7 @@ Before the version bump commit, the same pipeline can be exercised without weake
 protected stable gate:
 
 ```bash
-pnpm release:verify -- --version=3.0.0 --channel=stable --diagnostic --allow-dirty
+pnpm release:verify -- --version=3.0.2 --channel=stable --diagnostic --allow-dirty
 ```
 
 ## Artifact Review
@@ -76,9 +76,9 @@ Required stable order:
 3. Smoke production docs and registry endpoints.
 4. Run artifact review mode on the exact master SHA.
 5. Approve the protected `v3-production` environment.
-6. Publish `poyraz-ui@3.0.0` to npm `latest` from the reviewed artifact.
+6. Publish `drape-ui@3.0.2` to npm `latest` from the reviewed artifact.
 7. Add `legacy-v2` to the declared final V2 version.
-8. Create immutable `v3.0.0` tag and GitHub Release.
+8. Create immutable `v3.0.2` tag and GitHub Release.
 9. Run npm package and production registry post-release smoke.
 
 Never run local `npm publish` for stable. The protected workflow must publish the reviewed
@@ -106,9 +106,9 @@ leave `registry.json` pointing to missing item payloads.
 
 ## Post-release
 
-1. Verify `npm view poyraz-ui@3.0.0 version` and npm `latest`.
+1. Verify `npm view drape-ui@3.0.2 version` and npm `latest`.
 2. Verify npm `legacy-v2` points to the declared V2 version.
-3. Install `poyraz-ui@3.0.0` in one clean Next.js and one clean Vite project.
+3. Install `drape-ui@3.0.2` in one clean Next.js and one clean Vite project.
 4. Install `@poyraz/button` from the production namespace.
 5. Verify the release tag points to the reviewed master commit.
 6. Verify checksums against the GitHub artifact.
@@ -120,7 +120,7 @@ leave `registry.json` pointing to missing item payloads.
 Runtime package rollback:
 
 ```bash
-pnpm remove poyraz-ui
+pnpm remove drape-ui
 pnpm add poyraz-ui@legacy-v2
 ```
 
@@ -131,10 +131,10 @@ installing V2.
 Uninstall V3 without a V2 fallback:
 
 ```bash
-pnpm remove poyraz-ui
+pnpm remove drape-ui
 ```
 
-Then remove `@import "poyraz-ui/preset.css";` and package imports. Registry-installed files are
+Then remove `@import "drape-ui/preset.css";` and package imports. Registry-installed files are
 consumer-owned and are not removed by uninstalling the npm package; revert or delete them
 through version control only after checking local modifications.
 

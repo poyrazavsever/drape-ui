@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://ui.poyrazavsever.com/schemas/release-config.schema.json",
-  "title": "Poyraz UI release configuration",
+  "title": "Drape UI release configuration",
   "type": "object",
   "required": ["schemaVersion", "product", "targetVersion", "registry", "npm", "milestones"],
   "properties": {
     "schemaVersion": { "const": 2 },
-    "product": { "const": "poyraz-ui" },
+    "product": { "const": "drape-ui" },
     "targetVersion": { "type": "string", "pattern": "^3\\.\\d+\\.\\d+(-[a-z]+\\.\\d+)?$" },
     "releaseTagPrefix": { "type": "string" },
     "repository": { "type": "string" },
@@ -40,7 +40,7 @@
         "tarball"
       ],
       "properties": {
-        "package": { "const": "poyraz-ui" },
+        "package": { "const": "drape-ui" },
         "role": { "const": "primary-v3-runtime" },
         "expectedMajor": { "const": 3 },
         "legacyVersion": { "type": "string", "pattern": "^2\\.\\d+\\.\\d+$" },

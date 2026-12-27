@@ -3,7 +3,7 @@
 import { parseArguments, runReleasePreflight } from "./release-lib.mjs";
 
 const args = parseArguments(process.argv.slice(2));
-const version = String(args.version ?? "3.0.0");
+const version = String(args.version ?? "3.0.2");
 const channel = String(args.channel ?? "stable");
 const diagnostic = args.diagnostic === true;
 
