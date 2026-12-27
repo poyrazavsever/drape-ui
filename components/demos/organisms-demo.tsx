@@ -27,8 +27,8 @@ import {
   Zap,
 } from "lucide-react";
 
-import { Button } from "poyraz-ui/atoms";
-import { Logo } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
+import { Logo } from "@drapeui/core/atoms";
 import {
   Navbar,
   NavbarTopBar,
@@ -43,7 +43,7 @@ import {
   NavbarMobileToggle,
   NavbarMobileMenu,
   NavbarMobileLink,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 import {
   Sidebar,
   SidebarHeader,
@@ -55,7 +55,7 @@ import {
   SidebarSeparator,
   SidebarFooter,
   SidebarTrigger,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 import {
   Footer,
   FooterGrid,
@@ -67,9 +67,9 @@ import {
   FooterSocialLink,
   FooterBottom,
   FooterBottomLinks,
-} from "poyraz-ui/organisms";
-import { AnnouncementBar } from "poyraz-ui/organisms";
-import { DataTable, type DataTableColumnDef } from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
+import { AnnouncementBar } from "@drapeui/core/organisms";
+import { DataTable, type DataTableColumnDef } from "@drapeui/core/organisms";
 
 /* ================================================================== */
 /*  NAVBAR DEMOS                                                       */

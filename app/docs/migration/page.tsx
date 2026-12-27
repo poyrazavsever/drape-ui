@@ -72,22 +72,13 @@ export default function MigrationPage() {
           components to the source registry when you need local ownership. Both routes can coexist
           during an incremental migration.
         </p>
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-          <span>
-            V2 blocker fixes through{" "}
-            <strong>{migration.support.securityAndBlockerFixesUntil}</strong>
-          </span>
-          <span>
-            End of maintenance <strong>{migration.support.endOfMaintenance}</strong>
-          </span>
-        </div>
       </header>
 
       <section className="grid gap-4 md:grid-cols-2">
         <div className="space-y-3 border border-border bg-surface p-5">
           <h2 className="text-poyraz-title font-semibold">Npm package upgrade</h2>
           <p className="text-sm text-muted-foreground">
-            Keep supported package imports and move the application to the V3 runtime package.
+            Replace <code>poyraz-ui</code> with <code>@drapeui/core</code> in dependencies, imports and CSS.
           </p>
           <CodeBlock lang="bash" code="pnpm add @drapeui/core@3" />
         </div>
@@ -224,7 +215,7 @@ pnpm migration:codemod --write -- src app components`}
 
       <div className="flex flex-wrap gap-5 text-sm font-semibold text-primary">
         <Link href="/docs/legacy/v2" className="inline-flex items-center gap-2 no-underline">
-          Stable V2 reference <ArrowRight className="size-4" />
+          V2 package migration <ArrowRight className="size-4" />
         </Link>
         <a
           href="https://github.com/poyrazavsever/drape-ui/blob/master/docs/v3/migration-v2-to-v3.md"

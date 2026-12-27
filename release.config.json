@@ -36,7 +36,7 @@
     { "version": "3.0.0-beta.1", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-beta.2", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-rc.1", "channel": "rc", "status": "planned" },
-    { "version": "3.0.3", "channel": "stable", "status": "candidate" }
+    { "version": "3.0.3", "channel": "stable", "status": "complete" }
   ],
   "support": {
     "v2BlockerFixesUntil": "2027-03-31",

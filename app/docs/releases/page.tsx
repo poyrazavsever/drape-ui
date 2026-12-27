@@ -18,13 +18,12 @@ export default function ReleasesPage() {
         <p className="text-xs font-semibold uppercase text-primary">Release</p>
         <h1 className="text-3xl font-bold text-foreground">Drape UI v{releaseConfig.targetVersion}</h1>
         <p className="text-base leading-7 text-muted-foreground">
-          V3 is the stable candidate for the Drape UI npm runtime package and source registry. Package
-          consumers receive semver updates; registry consumers install and own only the component
-          source they want to customize.
+          Install @drapeui/core for versioned updates or use the source registry to customize
+          individual components in your project.
         </p>
         <div className="flex flex-wrap items-center gap-3 text-sm">
-          <span className="inline-flex items-center gap-2 border border-warning/40 bg-warning-muted px-3 py-1.5 font-medium text-warning-muted-foreground">
-            <Clock3 className="size-4" /> Stable candidate
+          <span className="inline-flex items-center gap-2 border border-success/40 bg-surface px-3 py-1.5 font-medium text-success">
+            <CheckCircle2 className="size-4" /> Stable
           </span>
           <code className="border border-border bg-muted px-3 py-1.5 text-foreground">
             {releaseConfig.registry.namespace}/button
@@ -89,9 +88,7 @@ export default function ReleasesPage() {
         <div className="space-y-4">
           <h2 className="text-xl font-semibold text-foreground">Compatibility</h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            V2 blocker support continues through {releaseConfig.support.v2BlockerFixesUntil}; end of
-            maintenance is {releaseConfig.support.v2EndOfMaintenance}. Stable V3 moves npm latest to
-            3.0.0 while the final V2 release remains available as legacy-v2.
+            For V2 projects, follow the migration guide before switching to @drapeui/core.
           </p>
           <div className="flex flex-wrap gap-4 text-sm font-medium">
             <Link className="text-primary hover:underline" href="/docs/migration">

@@ -6,32 +6,29 @@ export default function LegacyV2Page() {
   return (
     <div className="space-y-10 pb-16">
       <header className="space-y-3">
-        <p className="text-xs font-bold uppercase text-warning-icon">Stable legacy</p>
-        <h1 className="text-poyraz-heading font-semibold">Poyraz UI V2</h1>
+        <p className="text-xs font-bold uppercase text-warning-icon">Migration</p>
+        <h1 className="text-poyraz-heading font-semibold">From Poyraz UI V2 to Drape UI</h1>
         <p className="max-w-3xl text-muted-foreground">
-          V2 package imports remain documented at this stable URL for existing applications. New
-          applications should use the V3 npm package or source registry.
-        </p>
-        <p className="max-w-3xl text-sm text-muted-foreground">
-          Planned blocker-fix support ends 2027-03-31. V2 reaches end of maintenance on 2027-06-30
-          and remains available under the <code>legacy-v2</code> dist-tag.
+          Replace <code>poyraz-ui</code> in your dependencies with <code>@drapeui/core</code>.
+          Update the package name in component imports and the preset stylesheet, then test each
+          component against the migration guide.
         </p>
       </header>
       <section className="space-y-3">
-        <h2 className="text-poyraz-title font-semibold">Package setup</h2>
-        <CodeBlock lang="bash" code="pnpm add poyraz-ui@legacy-v2" />
+        <h2 className="text-poyraz-title font-semibold">V3 setup</h2>
+        <CodeBlock lang="bash" code="pnpm add @drapeui/core@3" />
         <CodeBlock
           lang="css"
           code={`@import "tailwindcss";
-@import "poyraz-ui/preset.css";`}
+@import "@drapeui/core/preset.css";`}
         />
       </section>
       <section className="space-y-3">
-        <h2 className="text-poyraz-title font-semibold">Package imports</h2>
+        <h2 className="text-poyraz-title font-semibold">V3 imports</h2>
         <CodeBlock
-          code={`import { Button, Card, Input } from "poyraz-ui/atoms";
-import { Dialog, Select } from "poyraz-ui/molecules";
-import { Navbar, Sidebar } from "poyraz-ui/organisms";`}
+          code={`import { Button, Card, Input } from "@drapeui/core/atoms";
+import { Dialog, Select } from "@drapeui/core/molecules";
+import { Navbar, Sidebar } from "@drapeui/core/organisms";`}
         />
       </section>
       <Link

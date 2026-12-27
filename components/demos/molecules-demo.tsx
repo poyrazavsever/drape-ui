@@ -15,15 +15,15 @@ import {
   PanelTop,
   PanelBottom,
 } from "lucide-react";
-import { toast } from "poyraz-ui/molecules";
+import { toast } from "@drapeui/core/molecules";
 
-import { Button } from "poyraz-ui/atoms";
-import { Input } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
-import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";
-import { Alert, AlertDescription, AlertTitle } from "poyraz-ui/molecules";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "poyraz-ui/molecules";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
+import { Button } from "@drapeui/core/atoms";
+import { Input } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
+import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";
+import { Alert, AlertDescription, AlertTitle } from "@drapeui/core/molecules";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@drapeui/core/molecules";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -31,7 +31,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   Pagination,
   PaginationContent,
@@ -40,7 +40,7 @@ import {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   Dialog,
   DialogContent,
@@ -49,9 +49,9 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "poyraz-ui/molecules";
-import { Popover, PopoverContent, PopoverTrigger } from "poyraz-ui/molecules";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
+import { Popover, PopoverContent, PopoverTrigger } from "@drapeui/core/molecules";
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@drapeui/core/molecules";
 import {
   Select,
   SelectContent,
@@ -60,7 +60,7 @@ import {
   SelectValue,
   SelectGroup,
   SelectLabel,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -70,10 +70,10 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-} from "poyraz-ui/molecules";
-import { HoverCard, HoverCardContent, HoverCardTrigger } from "poyraz-ui/molecules";
-import { Calendar } from "poyraz-ui/molecules";
-import { DatePicker } from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
+import { HoverCard, HoverCardContent, HoverCardTrigger } from "@drapeui/core/molecules";
+import { Calendar } from "@drapeui/core/molecules";
+import { DatePicker } from "@drapeui/core/molecules";
 import {
   Drawer,
   DrawerClose,
@@ -83,7 +83,7 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   Modal,
   ModalClose,
@@ -93,7 +93,7 @@ import {
   ModalHeader,
   ModalTitle,
   ModalTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   CommandPalette,
   CommandPaletteTrigger,
@@ -104,7 +104,7 @@ import {
   CommandPaletteItem,
   CommandPaletteSeparator,
   CommandPaletteFooter,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import {
   Sheet,
   SheetTrigger,
@@ -114,7 +114,7 @@ import {
   SheetTitle,
   SheetDescription,
   SheetClose,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 function CalendarDemo() {
   const [date, setDate] = React.useState<Date | undefined>(new Date());

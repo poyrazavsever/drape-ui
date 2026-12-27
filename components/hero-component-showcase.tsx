@@ -29,7 +29,7 @@ import {
   Switch,
   Textarea,
   Typography,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 import {
   Accordion,
   AccordionContent,
@@ -124,7 +124,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
   toast,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 const HERO_COMPONENT_ROWS = [
   ["Avatar", "Badge", "Bg Pattern", "Button", "Card", "Checkbox", "Form Fields"],
@@ -273,7 +273,7 @@ function HeroComponentPreview({
             <CardDescription>Copy it, customize it, ship it.</CardDescription>
           </CardHeader>
           <CardContent>
-            <Badge variant="outline">poyraz-ui</Badge>
+            <Badge variant="outline">@drapeui/core</Badge>
           </CardContent>
         </Card>
       );

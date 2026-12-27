@@ -35,7 +35,7 @@ assert.equal(distTagForChannel(config, "rc"), "next");
 
 assert.equal(
   assertReleaseRequest(config, { version: "3.0.3", channel: "stable" }).status,
-  "candidate",
+  "complete",
 );
 assert.equal(
   assertReleaseRequest(config, { version: "3.0.0-rc.1", channel: "rc" }).status,

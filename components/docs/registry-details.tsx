@@ -4,7 +4,7 @@ import * as React from "react";
 import { FileCode2, Package, ShieldCheck, SlidersHorizontal } from "lucide-react";
 import { usePathname } from "next/navigation";
 
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 
 import docsCatalog from "@/src/docs-registry.json";
 import { CodeBlock } from "@/components/docs/code-snippet";
