@@ -1,7 +1,7 @@
 "use client";
 
-import { DataTable, DataTableCore, type DataTableColumnDef } from "poyraz-ui/organisms";
-import { Badge } from "poyraz-ui/atoms";
+import { DataTable, DataTableCore, type DataTableColumnDef } from "@drapeui/core/organisms";
+import { Badge } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 /* ── Sample data ─────────────────────────────────────────────────── */
@@ -161,8 +161,8 @@ export default function DataTablePage() {
     <ComponentPage
       name="Data Table"
       description="Full-featured data table with sorting, searching, pagination, row selection, and column visibility."
-      importCode={`import { DataTable } from "poyraz-ui/organisms";
-import type { DataTableColumnDef } from "poyraz-ui/organisms";`}
+      importCode={`import { DataTable } from "@drapeui/core/organisms";
+import type { DataTableColumnDef } from "@drapeui/core/organisms";`}
     >
       <DemoSection
         title="Full Featured"

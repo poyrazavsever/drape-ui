@@ -1,7 +1,7 @@
 "use client";
 
-import { Switch } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Switch } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function SwitchPage() {
@@ -9,7 +9,7 @@ export default function SwitchPage() {
     <ComponentPage
       name="Switch"
       description="An on/off toggle control built on Radix Switch. Perfect for boolean settings."
-      importCode={`import { Switch } from "poyraz-ui/atoms";`}
+      importCode={`import { Switch } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Default"

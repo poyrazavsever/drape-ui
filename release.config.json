@@ -1,10 +1,10 @@
 {
   "$schema": "./docs/v3/release-config.schema.json",
   "schemaVersion": 2,
-  "product": "poyraz-ui",
-  "targetVersion": "3.0.0",
+  "product": "drape-ui",
+  "targetVersion": "3.0.2",
   "releaseTagPrefix": "v",
-  "repository": "poyrazavsever/poyraz-ui",
+  "repository": "poyrazavsever/drape-ui",
   "registry": {
     "namespace": "@poyraz",
     "homepage": "https://ui.poyrazavsever.com",
@@ -15,7 +15,7 @@
     "smokeItems": ["poyraz-theme", "poyraz-utils", "button", "dialog", "navbar"]
   },
   "npm": {
-    "package": "poyraz-ui",
+    "package": "@drapeui/core",
     "role": "primary-v3-runtime",
     "expectedMajor": 3,
     "legacyVersion": "2.1.0",
@@ -36,7 +36,7 @@
     { "version": "3.0.0-beta.1", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-beta.2", "channel": "beta", "status": "complete" },
     { "version": "3.0.0-rc.1", "channel": "rc", "status": "planned" },
-    { "version": "3.0.0", "channel": "stable", "status": "candidate" }
+    { "version": "3.0.2", "channel": "stable", "status": "candidate" }
   ],
   "support": {
     "v2BlockerFixesUntil": "2027-03-31",

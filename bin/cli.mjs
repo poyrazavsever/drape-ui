@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 
 /**
- * poyraz-ui init — Interactive setup wizard
+ * @drapeui/core init — Interactive setup wizard
  *
  * Usage:
- *   npx poyraz-ui init
- *   npx poyraz-ui init --mode package
- *   npx poyraz-ui init --mode registry
- *   npx poyraz-ui init --css ./src/app/globals.css
+ *   npx @drapeui/core init
+ *   npx @drapeui/core init --mode package
+ *   npx @drapeui/core init --mode registry
+ *   npx @drapeui/core init --css ./src/app/globals.css
  */
 
 import { createInterface } from "node:readline";
@@ -59,7 +59,7 @@ const cyan = (t) => `\x1b[36m${t}\x1b[0m`;
 function banner() {
   console.log("");
   console.log(bold(red("  ╔═══════════════════════════════╗")));
-  console.log(bold(red("  ║    ") + "POYRAZ UI V3 DISTRIBUTION" + red("    ║")));
+  console.log(bold(red("  ║    ") + "DRAPE UI V3  DISTRIBUTION" + red("    ║")));
   console.log(bold(red("  ╚═══════════════════════════════╝")));
   console.log(dim("  Minimal • Brutalist • Themeable"));
   console.log("");
@@ -99,7 +99,7 @@ function detectCssFile() {
 
 /* ── Preset import snippet ────────────────────────────────────────── */
 
-const PRESET_IMPORT = `@import "poyraz-ui/preset.css";`;
+const PRESET_IMPORT = `@import "@drapeui/core/preset.css";`;
 
 function ensurePresetImport(cssPath) {
   const fullPath = resolve(process.cwd(), cssPath);
@@ -109,7 +109,7 @@ function ensurePresetImport(cssPath) {
   }
 
   const content = readFileSync(fullPath, "utf-8");
-  if (content.includes("poyraz-ui/preset.css")) {
+  if (content.includes("@drapeui/core/preset.css")) {
     console.log(dim(`  ↳ preset.css already imported in ${cssPath}`));
     return true;
   }
@@ -135,22 +135,7 @@ function generateThemeFile(outputPath) {
   const fullPath = resolve(process.cwd(), outputPath);
   mkdirSync(dirname(fullPath), { recursive: true });
 
-  const content = `import { poyrazLightTheme, poyrazDarkTheme, poyrazThemes } from "poyraz-ui/themes";
-
-// You can customise themes by spreading and overriding variables:
-//
-// const customLight = {
-//   ...poyrazLightTheme,
-//   name: "custom-light",
-//   variables: {
-//     ...poyrazLightTheme.variables,
-//     "--poyraz-primary": "#2563eb",            // blue-600
-//     "--poyraz-primary-foreground": "#ffffff",
-//   },
-// };
-
-export { poyrazLightTheme, poyrazDarkTheme, poyrazThemes };
-`;
+  const content = `export { drapeThemes } from "@drapeui/core/themes";\n`;
 
   writeFileSync(fullPath, content, "utf-8");
   console.log(green(`  ✓ Created ${outputPath}`));
@@ -164,16 +149,16 @@ function printLayoutSnippet() {
   console.log("");
   console.log(dim("  ┌─────────────────────────────────────────────────────────┐"));
   console.log(
-    `  ${dim("│")} ${cyan('import { ThemeProvider } from "reactive-switcher";')}      ${dim("│")}`,
+    `  ${dim("│")} ${cyan('import { ThemeProvider } from "@drapeui/switcher";')}      ${dim("│")}`,
   );
   console.log(
-    `  ${dim("│")} ${cyan('import { poyrazThemes } from "@/lib/themes";')}           ${dim("│")}`,
+    `  ${dim("│")} ${cyan('import { drapeThemes } from "@/lib/themes";')}           ${dim("│")}`,
   );
   console.log(
     `  ${dim("│")}                                                           ${dim("│")}`,
   );
   console.log(
-    `  ${dim("│")} ${cyan("<ThemeProvider themes={poyrazThemes}>")}                   ${dim("│")}`,
+    `  ${dim("│")} ${cyan("<ThemeProvider themes={drapeThemes}>")}                   ${dim("│")}`,
   );
   console.log(
     `  ${dim("│")} ${cyan("  {children}")}                                            ${dim("│")}`,
@@ -200,9 +185,7 @@ function printRegistrySetup() {
   console.log(cyan("  pnpm dlx shadcn@latest add @poyraz/button"));
   console.log("");
   console.log(
-    dim(
-      "  Registry mode does not add poyraz-ui/preset.css or package theme imports automatically.",
-    ),
+    dim("  Registry mode does not add @drapeui/core/preset.css or package theme imports automatically."),
   );
   console.log(dim("  Installed files are consumer-owned; review diffs before overwriting them."));
 }
@@ -217,7 +200,7 @@ async function main() {
     await init(args);
   } else {
     console.log(red(`  Unknown command: ${command}`));
-    console.log(dim("  Usage: npx poyraz-ui init"));
+    console.log(dim("  Usage: npx @drapeui/core init"));
     process.exit(1);
   }
 }
@@ -243,7 +226,7 @@ async function init(args) {
     printRegistrySetup();
     console.log("");
     console.log(green(bold("  ✓ Registry instructions ready!")));
-    console.log(dim("  Docs: https://ui.poyrazavsever.com/docs/installation"));
+    console.log(dim("  Docs: https://drapeui.com/docs/installation"));
     console.log("");
     rl.close();
     return;
@@ -266,11 +249,11 @@ async function init(args) {
   console.log(bold("  Step 1: Preset CSS"));
   ensurePresetImport(cssPath);
 
-  // 3. Ask about reactive-switcher
+  // 3. Ask about @drapeui/switcher
   console.log("");
   console.log(bold("  Step 2: Theme Switching"));
   const wantThemes = await confirm(
-    "  Would you like to set up reactive-switcher for dark mode/multi-theme support?",
+    "  Would you like to set up @drapeui/switcher for dark mode/multi-theme support?",
   );
 
   if (wantThemes) {
@@ -282,22 +265,22 @@ async function init(args) {
     printLayoutSnippet();
 
     // Remind to install
-    console.log(bold("  Don't forget to install reactive-switcher:"));
-    console.log(cyan("  npm install reactive-switcher"));
+    console.log(bold("  Don't forget to install @drapeui/switcher:"));
+    console.log(cyan("  npm install @drapeui/switcher"));
     console.log("");
   } else {
-    console.log(dim("  ↳ Skipped. Poyraz UI works standalone in light mode by default."));
-    console.log(dim("  ↳ You can add reactive-switcher later by running this command again."));
+    console.log(dim("  ↳ Skipped. Drape UI works standalone in light mode by default."));
+    console.log(dim("  ↳ You can add @drapeui/switcher later by running this command again."));
     console.log("");
   }
 
   // 4. Done
   console.log(green(bold("  ✓ Setup complete!")));
   console.log("");
-  console.log(dim("  Package install: pnpm add poyraz-ui@3"));
-  console.log(dim("  Own the source: npx poyraz-ui@3 init --mode registry"));
-  console.log(dim("  Docs: https://ui.poyrazavsever.com/docs/installation"));
-  console.log(dim("  Help: https://ui.poyrazavsever.com/docs/troubleshooting"));
+  console.log(dim("  Package install: pnpm add @drapeui/core@3"));
+  console.log(dim("  Own the source: npx @drapeui/core@3 init --mode registry"));
+  console.log(dim("  Docs: https://drapeui.com/docs/installation"));
+  console.log(dim("  Help: https://drapeui.com/docs/troubleshooting"));
   console.log("");
 
   rl.close();

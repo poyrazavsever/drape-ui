@@ -177,7 +177,7 @@ try {
     ]),
   ];
   await writeFile(githubTsconfigPath, `${JSON.stringify(githubTsconfig, null, 2)}\n`);
-  const githubOrigin = "https://raw.githubusercontent.com/poyrazavsever/poyraz-ui/v3/public";
+  const githubOrigin = "https://raw.githubusercontent.com/poyrazavsever/drape-ui/v3/public";
   await writeFile(
     join(githubDestination, "components.json"),
     `${JSON.stringify(componentsConfig("next", githubOrigin), null, 2)}\n`,

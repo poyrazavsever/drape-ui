@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { defineConfig } from "tsup";
 import { readdir, readFile, writeFile } from "fs/promises";
 import { join } from "path";
@@ -21,6 +22,11 @@ async function addUseClientDirective() {
 }
 
 export default defineConfig({
+  define: {
+    __DRAPE_LOGO__: JSON.stringify(
+      "data:image/svg+xml;base64," + readFileSync("brand/icon.svg").toString("base64"),
+    ),
+  },
   entry: {
     index: "src/index.ts",
     "atoms/index": "src/atoms/index.ts",

@@ -19,9 +19,9 @@ import {
   FooterCTA,
   FooterApp,
   FooterAppLink,
-} from "poyraz-ui/organisms";
-import { Button } from "poyraz-ui/atoms";
-import { Logo } from "poyraz-ui/atoms";
+} from "@drapeui/core/organisms";
+import { Button } from "@drapeui/core/atoms";
+import { Logo } from "@drapeui/core/atoms";
 import { Github, Twitter, Linkedin, Mail, Apple, Smartphone } from "lucide-react";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
@@ -36,7 +36,7 @@ export default function FooterPage() {
   FooterBottom, FooterBottomLinks, FooterNewsletter,
   FooterDivider, FooterDescription, FooterBadge,
   FooterLinkGroup, FooterCTA, FooterApp, FooterAppLink,
-} from "poyraz-ui/organisms";`}
+} from "@drapeui/core/organisms";`}
     >
       <DemoSection
         title="Full Footer"

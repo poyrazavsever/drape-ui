@@ -1,13 +1,14 @@
+import { Site } from "@/components/site-navbar";
 import type { Metadata } from "next";
 import "./globals.css";
-import { Toaster } from "poyraz-ui/molecules";
+import "./drape.css";
+import "@/web/shell.css";
+import { Toaster } from "@drapeui/core/molecules";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
-  title: "Poyraz Avsever's UI Kit - Poyraz UI - Minimal React Components",
-  description:
-    "Poyraz UI is a minimal design system built with React, Next.js, Tailwind CSS v4, and Radix UI. It offers a collection of clean, accessible components that you can customize to create your own unique designs.",
-  icons: "/favicon.ico",
+  title: "Drape UI — React components and blocks",
+  description: "Explore Drape UI components, blocks and theme presets for React and Tailwind CSS.",
 };
 
 export default function RootLayout({
@@ -19,7 +20,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className="antialiased">
         <ThemeProvider>
-          {children}
+          <Site>{children}</Site>
           <Toaster />
         </ThemeProvider>
       </body>

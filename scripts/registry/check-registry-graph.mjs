@@ -47,7 +47,7 @@ function getLocalDependencyName(address) {
     const match = url.pathname.match(/\/r\/([^/]+)\.json$/);
     return match?.[1] ?? null;
   } catch {
-    const githubPrefix = "poyrazavsever/poyraz-ui/";
+    const githubPrefix = "poyrazavsever/drape-ui/";
     return address.startsWith(githubPrefix)
       ? address.slice(githubPrefix.length).split("#")[0]
       : null;

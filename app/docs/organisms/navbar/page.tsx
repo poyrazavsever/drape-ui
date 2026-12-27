@@ -28,9 +28,9 @@ import {
   NavbarMobileDrillTrigger,
   NavbarMobileDrillPanel,
   NavbarDivider,
-} from "poyraz-ui/organisms";
-import { Button } from "poyraz-ui/atoms";
-import { Logo } from "poyraz-ui/atoms";
+} from "@drapeui/core/organisms";
+import { Button } from "@drapeui/core/atoms";
+import { Logo } from "@drapeui/core/atoms";
 import { Layers, Zap, Globe } from "lucide-react";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
@@ -52,7 +52,7 @@ export default function NavbarPage() {
   NavbarMobileDropdown, NavbarMobileDrillMenu,
   NavbarMobileDrillTrigger, NavbarMobileDrillPanel,
   NavbarSearch, NavbarDivider,
-} from "poyraz-ui/organisms";`}
+} from "@drapeui/core/organisms";`}
     >
       {/* ─── 1. Default ─────────────────────────────── */}
       <DemoSection

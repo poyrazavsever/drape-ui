@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ScrollArea } from "poyraz-ui/atoms";
+import { ScrollArea } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 function VerticalDemo() {
@@ -70,7 +70,7 @@ export default function ScrollAreaPage() {
     <ComponentPage
       name="Scroll Area"
       description="A styled scroll container with a brutalist dashed scrollbar. Supports vertical, horizontal, and both orientations with three size presets."
-      importCode={`import { ScrollArea } from "poyraz-ui/atoms";`}
+      importCode={`import { ScrollArea } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Vertical"

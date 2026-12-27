@@ -8,7 +8,7 @@ export default function AvatarPage() {
     <ComponentPage
       name="Avatar"
       description="User image and fallback primitive with explicit size and radius recipes."
-      importCode={`import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";`}
+      importCode={`import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="With Image"

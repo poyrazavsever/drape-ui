@@ -1,5 +1,6 @@
 "use client";
 
+import { ArticleHeader } from "@/web/shell";
 import * as React from "react";
 
 import { CodeBlock } from "@/components/docs/code-snippet";
@@ -42,10 +43,7 @@ export function ComponentPage({
 }) {
   return (
     <div className="min-w-0 space-y-10">
-      <div className="space-y-3">
-        <h1 className="text-2xl font-black tracking-tight">{name}</h1>
-        <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">{description}</p>
-      </div>
+      <ArticleHeader title={name} description={description} />
       <section className="space-y-3">
         <h2 className="text-sm font-bold uppercase tracking-widest text-placeholder">Import</h2>
         <CodeBlock code={importCode} />

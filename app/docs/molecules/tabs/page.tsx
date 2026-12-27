@@ -1,8 +1,8 @@
 "use client";
 
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
-import { Input } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
+import { Input } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function TabsPage() {
@@ -15,7 +15,7 @@ export default function TabsPage() {
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

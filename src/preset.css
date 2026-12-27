@@ -1,17 +1,17 @@
 /**
- * Poyraz UI — Tailwind v4 Preset
+ * Drape UI — Tailwind v4 Preset
  *
- * Import this in your project's CSS to apply the Poyraz design tokens:
+ * Import this in your project's CSS to apply the Drape design tokens:
  *
  * ```css
  * @import "tailwindcss";
- * @import "poyraz-ui/preset.css";
+ * @import "@drapeui/core/preset.css";
  * ```
  *
- * Works standalone (light mode) or with reactive-switcher for multi-theme support.
+ * Works standalone (light mode) or with @drapeui/switcher for multi-theme support.
  */
 
-/* Scan poyraz-ui dist files so Tailwind generates the utility classes used by components */
+/* Scan @drapeui/core dist files so Tailwind generates the utility classes used by components */
 @source "../dist";
 
 /* @poyraz-tokens:start */

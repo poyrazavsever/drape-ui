@@ -19,7 +19,7 @@ import {
   SidebarSubMenu,
   SidebarSubMenuItem,
   SidebarUserProfile,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 import {
   Home,
   Settings,
@@ -92,7 +92,7 @@ export default function SidebarPage() {
   SidebarTrigger, SidebarSearch,
   SidebarSubMenu, SidebarSubMenuItem,
   SidebarUserProfile, useSidebar,
-} from "poyraz-ui/organisms";`}
+} from "@drapeui/core/organisms";`}
     >
       {/* ─── 1. Full Featured ────────────────────────── */}
       <DemoSection

@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Calendar, type DateRange } from "poyraz-ui/molecules";
+import { Calendar, type DateRange } from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 function CalendarDemo() {
@@ -19,7 +19,7 @@ export default function CalendarPage() {
     <ComponentPage
       name="Calendar"
       description="Controlled or uncontrolled single/range calendar with semantic today, selection and range states plus solid, soft and glass surfaces."
-      importCode={`import { Calendar } from "poyraz-ui/molecules";`}
+      importCode={`import { Calendar } from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

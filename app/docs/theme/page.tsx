@@ -1,3 +1,4 @@
+import { Syntax } from "@/web/syntax";
 import type { ReactNode } from "react";
 
 import tokenSource from "@/src/theme-tokens.json";
@@ -332,14 +333,20 @@ export default function ThemePage() {
         description="Override semantic variables for product themes. Keep component source independent from raw hex values and regenerate preset.css only when changing the library's canonical source."
       >
         <pre className="overflow-x-auto rounded-md border border-border bg-inverted p-4 text-poyraz-body-sm text-inverted-foreground shadow-sm">
-          <code>{`:root {
+          <code>
+            <Syntax
+              dark
+              lang="css"
+              code={`:root {
   --poyraz-primary: oklch(58% 0.22 25);
   --poyraz-surface: oklch(99% 0.01 25);
   --poyraz-radius-sm: 0.625rem;
 }
 
 /* Low-power dashboards */
-<main data-poyraz-performance="low">...</main>`}</code>
+<main data-poyraz-performance="low">...</main>`}
+            />
+          </code>
         </pre>
         <p className="text-poyraz-caption text-muted-foreground">
           Canonical source: <code>src/theme-tokens.json</code>. Generated CSS guard:{" "}

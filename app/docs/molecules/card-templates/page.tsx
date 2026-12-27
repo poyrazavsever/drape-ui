@@ -1,7 +1,7 @@
 "use client";
 
 import { BarChart3, ShoppingCart } from "lucide-react";
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 import {
   ArticleCard,
   ImageCard,
@@ -10,7 +10,7 @@ import {
   ProductCard,
   StatsCard,
   TestimonialCard,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function CardTemplatesPage() {
@@ -18,7 +18,7 @@ export default function CardTemplatesPage() {
     <ComponentPage
       name="Card Templates"
       description="Independent registry blocks built on the Card atom. Each template can be installed and customized without pulling the other templates."
-      importCode={`import { ArticleCard, StatsCard, PricingCard } from "poyraz-ui/molecules";`}
+      importCode={`import { ArticleCard, StatsCard, PricingCard } from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Content Cards"

@@ -25,7 +25,7 @@ export const mainNav: NavItem[] = [
   { label: "Components", href: "/docs/atoms" },
   {
     label: "GitHub",
-    href: "https://github.com/poyrazavsever/poyraz-ui",
+    href: "https://github.com/poyrazavsever/drape-ui",
     external: true,
   },
 ];
@@ -57,12 +57,12 @@ export const footerNav: FooterSection[] = [
     links: [
       {
         label: "GitHub",
-        href: "https://github.com/poyrazavsever/poyraz-ui",
+        href: "https://github.com/poyrazavsever/drape-ui",
         external: true,
       },
       {
         label: "npm",
-        href: "https://npmjs.com/package/poyraz-ui",
+        href: "https://npmjs.com/package/@drapeui/core",
         external: true,
       },
     ],
@@ -73,7 +73,7 @@ export const footerNav: FooterSection[] = [
 
 export const socialLinks = {
   github: "https://github.com/poyrazavsever",
-  repo: "https://github.com/poyrazavsever/poyraz-ui",
+  repo: "https://github.com/poyrazavsever/drape-ui",
   website: "https://poyrazavsever.com",
 };
 

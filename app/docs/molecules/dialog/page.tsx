@@ -1,8 +1,8 @@
 "use client";
 
-import { Button } from "poyraz-ui/atoms";
-import { Input } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
+import { Input } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import {
   Dialog,
   DialogContent,
@@ -11,7 +11,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function DialogPage() {
@@ -27,7 +27,7 @@ export default function DialogPage() {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"

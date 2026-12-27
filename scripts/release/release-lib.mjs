@@ -62,7 +62,7 @@ export function assertReleaseRequest(config, { version, channel }) {
     config.npm.role !== "primary-v3-runtime" ||
     config.npm.expectedMajor !== targetMajor
   ) {
-    throw new Error("V3 must publish the poyraz-ui runtime package and source registry together.");
+    throw new Error("V3 must publish the drape-ui runtime package and source registry together.");
   }
 
   if (

@@ -8,7 +8,7 @@ export default function BadgePage() {
     <ComponentPage
       name="Badge"
       description="Soft labels and semantic status indicators with independent surface, size and radius variants."
-      importCode={`import { Badge } from "poyraz-ui/atoms";`}
+      importCode={`import { Badge } from "@drapeui/core/atoms";`}
     >
       <DemoSection
         title="Variants"

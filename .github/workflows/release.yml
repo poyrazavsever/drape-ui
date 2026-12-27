@@ -6,7 +6,7 @@ on:
       version:
         description: Declared version from release.config.json
         required: true
-        default: 3.0.0
+        default: 3.0.2
         type: string
       channel:
         description: Release channel
@@ -65,7 +65,7 @@ jobs:
         run: pnpm release:tarball-smoke -- --tarball release-artifacts/npm/*.tgz
       - uses: actions/upload-artifact@v7
         with:
-          name: poyraz-ui-${{ inputs.version }}
+          name: drape-ui-${{ inputs.version }}
           path: release-artifacts
           if-no-files-found: error
           retention-days: 30
@@ -90,7 +90,7 @@ jobs:
           throw new Error('Faz 16 npm publish workflow is not ready; stable publishing is blocked.')}"
       - uses: actions/download-artifact@v8
         with:
-          name: poyraz-ui-${{ inputs.version }}
+          name: drape-ui-${{ inputs.version }}
           path: release-artifacts
       - uses: actions/setup-node@v6
         with:
@@ -122,7 +122,7 @@ jobs:
           release-artifacts/release.json
           release-artifacts/SHA256SUMS.txt
           --target "${{ github.sha }}"
-          --title "Poyraz UI v${{ inputs.version }}"
+          --title "Drape UI v${{ inputs.version }}"
           --notes-file release-artifacts/RELEASE_NOTES.md
           ${{ inputs.channel != 'stable' && '--prerelease' || '' }}
 
@@ -145,7 +145,7 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
-          LEGACY_PACKAGE=$(node -e "const c=require('./release.config.json'); process.stdout.write(c.npm.package+'@'+c.npm.legacyVersion)")
+          LEGACY_PACKAGE=$(node -e "const c=require('./release.config.json'); process.stdout.write('poyraz-ui@'+c.npm.legacyVersion)")
           LEGACY_TAG=$(node -e "const c=require('./release.config.json'); process.stdout.write(c.npm.maintenanceTag)")
           npm dist-tag add "$LEGACY_PACKAGE" "$LEGACY_TAG"
 
@@ -171,5 +171,5 @@ jobs:
           test "$(npm view "$PACKAGE@${{ inputs.version }}" version)" = "${{ inputs.version }}"
           test "$(npm view "$PACKAGE" dist-tags.$TAG)" = "${{ inputs.version }}"
       - name: Smoke install from npm registry
-        run: pnpm release:tarball-smoke -- --package-spec poyraz-ui@${{ inputs.version }}
+        run: pnpm release:tarball-smoke -- --package-spec drape-ui@${{ inputs.version }}
       - run: pnpm release:smoke -- --attempts=12 --delay-ms=10000

@@ -1,8 +1,8 @@
 "use client";
 
-import { Button } from "poyraz-ui/atoms";
-import { Input } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
+import { Input } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 import {
   Drawer,
   DrawerClose,
@@ -12,7 +12,7 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import { ComponentPage, DemoSection } from "@/components/docs/code-block";
 
 export default function DrawerPage() {
@@ -29,7 +29,7 @@ export default function DrawerPage() {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "poyraz-ui/molecules";`}
+} from "@drapeui/core/molecules";`}
     >
       <DemoSection
         title="Default"
