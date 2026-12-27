@@ -1,10 +1,10 @@
-# Poyraz UI Registry Kullanımı
+# Drape UI Registry Kullanımı
 
-Poyraz UI v3 iki resmi dağıtım yolu sunar. Bu belge, npm runtime package yerine
+Drape UI v3 iki resmi dağıtım yolu sunar. Bu belge, npm runtime package yerine
 component kaynağını consumer projede sahiplenmek isteyen kullanıcılar için source
 registry yolunu anlatır. Registry, resmî shadcn schema ve CLI akışını kullanır.
 
-Merkezi semver update ve package import isteyen kullanıcılar `pnpm add poyraz-ui@3`
+Merkezi semver update ve package import isteyen kullanıcılar `pnpm add @drapeui/core@3`
 ile npm dağıtımını kullanmalıdır. Npm package ve registry aynı V3 component sözleşmesinden
 üretilir.
 
@@ -41,7 +41,7 @@ yönlendirilebilir:
 pnpm dlx shadcn@latest add @poyraz/button
 ```
 
-Poyraz UI'nin atom taxonomy'sini kullanan varsayılan alias'larda kurulum sonucu:
+Drape UI'nin atom taxonomy'sini kullanan varsayılan alias'larda kurulum sonucu:
 
 ```text
 components/ui/atoms/button.tsx
@@ -85,7 +85,7 @@ pnpm dlx shadcn@latest add https://ui.poyrazavsever.com/r/button.json
 Repository public olduğunda GitHub raw item adresi de kullanılabilir:
 
 ```bash
-pnpm dlx shadcn@latest add https://raw.githubusercontent.com/poyrazavsever/poyraz-ui/v3/public/r/button.json
+pnpm dlx shadcn@latest add https://raw.githubusercontent.com/poyrazavsever/drape-ui/v3/public/r/button.json
 ```
 
 Button'ın Poyraz registry dependency'leri namespaced olduğu için GitHub veya

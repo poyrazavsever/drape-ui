@@ -1,10 +1,10 @@
-# Poyraz UI — AI Consumer Guide
+# Drape UI — AI Consumer Guide
 
-Bu doküman, `poyraz-ui` paketini başka bir React/Next.js projesinde kullanmak isteyen bir geliştiricinin veya bir AI kod asistanının doğrudan okuyup doğru kararlar verebilmesi için hazırlanmıştır.
+Bu doküman, `@drapeui/core` paketini başka bir React/Next.js projesinde kullanmak isteyen bir geliştiricinin veya bir AI kod asistanının doğrudan okuyup doğru kararlar verebilmesi için hazırlanmıştır.
 
-Amaç: Bir projede UI geliştirirken AI’a bu dosyayı verip “poyraz-ui kullanarak bu ekranı oluştur” dediğinizde, AI’ın doğru import path’lerini, doğru componentleri, doğru variantları, doğru tema yaklaşımını ve doğru tasarım dilini uygulaması.
+Amaç: Bir projede UI geliştirirken AI’a bu dosyayı verip “@drapeui/core kullanarak bu ekranı oluştur” dediğinizde, AI’ın doğru import path’lerini, doğru componentleri, doğru variantları, doğru tema yaklaşımını ve doğru tasarım dilini uygulaması.
 
-Referans paket: `poyraz-ui@3.0.2`
+Referans paket: `@drapeui/core@3.0.3`
 
 ---
 
@@ -13,24 +13,24 @@ Referans paket: `poyraz-ui@3.0.2`
 Eğer bu dokümanı bir AI’a vereceksen, aşağıdaki bölümü prompt’un başına koyabilirsin:
 
 ```md
-Bu projede UI için poyraz-ui kullan.
+Bu projede UI için @drapeui/core kullan.
 
 Kurallar:
-- React componentleri için `poyraz-ui/atoms`, `poyraz-ui/molecules`, `poyraz-ui/organisms` import path’lerini kullan.
-- Global CSS’e `@import "poyraz-ui/preset.css";` eklenmiş kabul et; ekli değilse ekle.
+- React componentleri için `@drapeui/core/atoms`, `@drapeui/core/molecules`, `@drapeui/core/organisms` import path’lerini kullan.
+- Global CSS’e `@import "@drapeui/core/preset.css";` eklenmiş kabul et; ekli değilse ekle.
 - Gereksiz custom CSS yazma. Önce component variantlarını, radius/size/surface/appearance/effect prop’larını ve Tailwind utility classlarını kullan.
 - Tasarım dili: minimal, soft, hafif rounded, clean border, mümkün olduğunda gölgesiz, dark-mode uyumlu, semantic token bazlı.
 - Buttonlarda varsayılan hover motion için mümkünse `effect="swap"` kullan. Shine/fill/border-draw efektlerini yalnızca bilinçli vurgu için kullan.
-- Form, overlay, dropdown, dialog, sheet, tabs, tooltip gibi davranışlı componentlerde poyraz-ui molecule componentlerini kullan; kendi headless implementation’ını yazma.
-- Layout seviyesinde Navbar, Sidebar, Footer, AnnouncementBar ve DataTable gerekiyorsa `poyraz-ui/organisms` kullan.
+- Form, overlay, dropdown, dialog, sheet, tabs, tooltip gibi davranışlı componentlerde @drapeui/core molecule componentlerini kullan; kendi headless implementation’ını yazma.
+- Layout seviyesinde Navbar, Sidebar, Footer, AnnouncementBar ve DataTable gerekiyorsa `@drapeui/core/organisms` kullan.
 - Componentleri erişilebilir şekilde kur: label/input ilişkisi, keyboard navigation, focus ring, aria-label, dialog title gibi gereklilikleri koru.
 ```
 
 ---
 
-## 2. Poyraz UI nedir?
+## 2. Drape UI nedir?
 
-Poyraz UI; React, Tailwind CSS v4 ve Radix UI temelli, minimal ve soft-glass tasarım diline sahip bir component sistemidir.
+Drape UI; React, Tailwind CSS v4 ve Radix UI temelli, minimal ve soft-glass tasarım diline sahip bir component sistemidir.
 
 Temel karakter:
 
@@ -54,20 +54,20 @@ Temel karakter:
 
 ## 3. Dağıtım modeli
 
-Poyraz UI iki farklı kullanım modelini destekler.
+Drape UI iki farklı kullanım modelini destekler.
 
 ### 3.1. Npm package kullanımı
 
 Merkezi versiyon yönetimi, hızlı kurulum ve paket importları için kullanılır.
 
 ```bash
-pnpm add poyraz-ui@3
+pnpm add @drapeui/core@3
 ```
 
 ```tsx
-import { Button, Card, Input } from "poyraz-ui/atoms";
-import { Dialog, Tabs } from "poyraz-ui/molecules";
-import { Navbar } from "poyraz-ui/organisms";
+import { Button, Card, Input } from "@drapeui/core/atoms";
+import { Dialog, Tabs } from "@drapeui/core/molecules";
+import { Navbar } from "@drapeui/core/organisms";
 ```
 
 Bu modelde component kaynak kodu projenize kopyalanmaz. Paket güncellendikçe componentler merkezi olarak güncellenir.
@@ -107,14 +107,14 @@ AI’a tavsiye:
 ### 4.1. Paket kurulumu
 
 ```bash
-pnpm add poyraz-ui@3
+pnpm add @drapeui/core@3
 ```
 
 Alternatifler:
 
 ```bash
-npm install poyraz-ui@3
-yarn add poyraz-ui@3
+npm install @drapeui/core@3
+yarn add @drapeui/core@3
 ```
 
 ### 4.2. Peer dependencies
@@ -134,7 +134,7 @@ Opsiyonel:
 - `react-hook-form` — `Form` molecule için
 - `@hookform/resolvers` — schema resolver için
 - `zod` — form validation için
-- `reactive-switcher` — hazır theme objectleriyle dinamik tema için
+- `@drapeui/switcher` — hazır theme objectleriyle dinamik tema için
 - `mermaid` — `Mermaid` molecule için
 
 ### 4.3. CSS kurulumu
@@ -143,7 +143,7 @@ Root global CSS dosyasına ekle:
 
 ```css
 @import "tailwindcss";
-@import "poyraz-ui/preset.css";
+@import "@drapeui/core/preset.css";
 ```
 
 Next.js App Router örneği:
@@ -161,7 +161,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-`poyraz-ui/preset.css` şunları sağlar:
+`@drapeui/core/preset.css` şunları sağlar:
 
 - Semantic color token bridge
 - Typography tokenları
@@ -179,41 +179,41 @@ Bu import yoksa componentler görsel olarak eksik, renksiz veya animasyonsuz gö
 Önerilen import path’leri:
 
 ```tsx
-import { Button, Card, Input } from "poyraz-ui/atoms";
-import { Dialog, DropdownMenu, Tabs } from "poyraz-ui/molecules";
-import { Navbar, Sidebar, Footer } from "poyraz-ui/organisms";
+import { Button, Card, Input } from "@drapeui/core/atoms";
+import { Dialog, DropdownMenu, Tabs } from "@drapeui/core/molecules";
+import { Navbar, Sidebar, Footer } from "@drapeui/core/organisms";
 ```
 
 Ana barrel de kullanılabilir:
 
 ```tsx
-import { Button, Dialog, Navbar } from "poyraz-ui";
+import { Button, Dialog, Navbar } from "@drapeui/core";
 ```
 
 Fakat AI için öneri:
 
-- Atom seviyesindeki componentleri `poyraz-ui/atoms` üzerinden import et.
-- Molecule seviyesindeki componentleri `poyraz-ui/molecules` üzerinden import et.
-- Layout ve büyük section componentlerini `poyraz-ui/organisms` üzerinden import et.
-- Theme objectleri gerekiyorsa `poyraz-ui/themes` kullan.
+- Atom seviyesindeki componentleri `@drapeui/core/atoms` üzerinden import et.
+- Molecule seviyesindeki componentleri `@drapeui/core/molecules` üzerinden import et.
+- Layout ve büyük section componentlerini `@drapeui/core/organisms` üzerinden import et.
+- Theme objectleri gerekiyorsa `@drapeui/core/themes` kullan.
 
 Theme import:
 
 ```tsx
-import { poyrazLightTheme, poyrazDarkTheme, poyrazThemes } from "poyraz-ui/themes";
+import { poyrazLightTheme, poyrazDarkTheme, poyrazThemes } from "@drapeui/core/themes";
 ```
 
 Utility:
 
 ```tsx
-import { cn } from "poyraz-ui";
+import { cn } from "@drapeui/core";
 ```
 
 ---
 
 ## 6. Tasarım dili
 
-Poyraz UI’ın ana tasarım dili:
+Drape UI’ın ana tasarım dili:
 
 - Minimal
 - Soft
@@ -240,7 +240,7 @@ AI tasarım kararları:
 
 ## 7. Tema ve token sistemi
 
-Poyraz UI componentleri semantic Tailwind utility’leri ve CSS variable’ları üzerinden çalışır.
+Drape UI componentleri semantic Tailwind utility’leri ve CSS variable’ları üzerinden çalışır.
 
 Sık kullanılan semantic utility’ler:
 
@@ -282,7 +282,7 @@ AI için kural:
 
 ## 8. Motion sistemi
 
-Poyraz UI motion sistemi CSS-only yaklaşımı tercih eder.
+Drape UI motion sistemi CSS-only yaklaşımı tercih eder.
 
 Button effect’leri:
 
@@ -313,7 +313,7 @@ AI için motion kuralı:
 Swap anatomy için önerilen yapı:
 
 ```tsx
-import { Button, ButtonIcon, ButtonLabel } from "poyraz-ui/atoms";
+import { Button, ButtonIcon, ButtonLabel } from "@drapeui/core/atoms";
 
 <Button effect="swap" swapTarget="both">
   <ButtonLabel>Devam et</ButtonLabel>
@@ -339,7 +339,7 @@ Atoms, en küçük ve temel UI yapı taşlarıdır.
 Import:
 
 ```tsx
-import { Button, ButtonIcon, ButtonLabel } from "poyraz-ui/atoms";
+import { Button, ButtonIcon, ButtonLabel } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -419,7 +419,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Badge } from "poyraz-ui/atoms";
+import { Badge } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -472,7 +472,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";
+import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -524,7 +524,7 @@ import {
   CardFooter,
   CardAction,
   CardImage,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -594,7 +594,7 @@ import {
   GlassCard,
   InteractiveCard,
   ExpandableCard,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 ```
 
 Kullanım amaçları:
@@ -624,7 +624,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Input, InputGroup, InputGroupAddon } from "poyraz-ui/atoms";
+import { Input, InputGroup, InputGroupAddon } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -679,7 +679,7 @@ import {
   PasswordInput,
   UrlInput,
   applyInputMask,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -722,7 +722,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Textarea } from "poyraz-ui/atoms";
+import { Textarea } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -746,7 +746,7 @@ soft
 Import:
 
 ```tsx
-import { Checkbox } from "poyraz-ui/atoms";
+import { Checkbox } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -767,7 +767,7 @@ Radix tabanlıdır. Controlled veya uncontrolled kullanılabilir.
 Import:
 
 ```tsx
-import { RadioGroup, RadioGroupItem } from "poyraz-ui/atoms";
+import { RadioGroup, RadioGroupItem } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -792,7 +792,7 @@ Kullanım:
 Import:
 
 ```tsx
-import { Switch } from "poyraz-ui/atoms";
+import { Switch } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -813,7 +813,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Label } from "poyraz-ui/atoms";
+import { Label } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -835,7 +835,7 @@ AI kuralı:
 Import:
 
 ```tsx
-import { Separator } from "poyraz-ui/atoms";
+import { Separator } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -852,7 +852,7 @@ Kullanım:
 Import:
 
 ```tsx
-import { Skeleton } from "poyraz-ui/atoms";
+import { Skeleton } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -873,7 +873,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { ScrollArea } from "poyraz-ui/atoms";
+import { ScrollArea } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -899,7 +899,7 @@ scrollbarSize?: "sm" | "md" | "lg"
 Import:
 
 ```tsx
-import { Logo } from "poyraz-ui/atoms";
+import { Logo } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -928,7 +928,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Typography, TextEffect } from "poyraz-ui/atoms";
+import { Typography, TextEffect } from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -1020,7 +1020,7 @@ import {
   PatternZigzag,
   PatternDashedGrid,
   PatternRadial,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 ```
 
 Kullanım:
@@ -1071,7 +1071,7 @@ import {
   AccordionItem,
   AccordionTrigger,
   AccordionContent,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1097,7 +1097,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Alert, AlertTitle, AlertDescription } from "poyraz-ui/molecules";
+import { Alert, AlertTitle, AlertDescription } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1165,7 +1165,7 @@ import {
   TooltipTrigger,
   TooltipContent,
   TooltipProvider,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1213,7 +1213,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Popover, PopoverTrigger, PopoverContent } from "poyraz-ui/molecules";
+import { Popover, PopoverTrigger, PopoverContent } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1241,7 +1241,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { HoverCard, HoverCardTrigger, HoverCardContent } from "poyraz-ui/molecules";
+import { HoverCard, HoverCardTrigger, HoverCardContent } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1279,7 +1279,7 @@ import {
   DropdownMenuRadioGroup,
   DropdownMenuRadioItem,
   DropdownMenuShortcut,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1321,7 +1321,7 @@ import {
   SelectLabel,
   SelectItem,
   SelectSeparator,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1362,7 +1362,7 @@ import {
   DialogDescription,
   DialogFooter,
   DialogClose,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1408,10 +1408,10 @@ import {
   ModalDescription,
   ModalFooter,
   ModalClose,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
-Modal, Dialog’a benzer fakat Poyraz UI’ın daha opinionated modal surface/size yaklaşımını sunar.
+Modal, Dialog’a benzer fakat Drape UI’ın daha opinionated modal surface/size yaklaşımını sunar.
 
 AI önerisi:
 
@@ -1434,7 +1434,7 @@ import {
   SheetDescription,
   SheetFooter,
   SheetClose,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1474,7 +1474,7 @@ import {
   DrawerDescription,
   DrawerFooter,
   DrawerClose,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Drawer `vaul` tabanlıdır.
@@ -1503,7 +1503,7 @@ import {
   CommandPaletteSeparator,
   CommandPaletteFooter,
   useCommandPalette,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1539,7 +1539,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "poyraz-ui/molecules";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1575,7 +1575,7 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
   BreadcrumbEllipsis,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1609,7 +1609,7 @@ import {
   PaginationPrevious,
   PaginationNext,
   PaginationEllipsis,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1640,7 +1640,7 @@ Kullanım:
 Import:
 
 ```tsx
-import { Toaster, toast } from "poyraz-ui/molecules";
+import { Toaster, toast } from "@drapeui/core/molecules";
 ```
 
 Root layout:
@@ -1684,7 +1684,7 @@ import {
   FormControl,
   FormDescription,
   FormMessage,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 `react-hook-form` ile kullanılır.
@@ -1725,7 +1725,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Calendar } from "poyraz-ui/molecules";
+import { Calendar } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1753,7 +1753,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { DatePicker } from "poyraz-ui/molecules";
+import { DatePicker } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1773,7 +1773,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Autocomplete } from "poyraz-ui/molecules";
+import { Autocomplete } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1799,7 +1799,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { Mermaid } from "poyraz-ui/molecules";
+import { Mermaid } from "@drapeui/core/molecules";
 ```
 
 Kullanım:
@@ -1833,7 +1833,7 @@ import {
   PricingCard,
   ProductCard,
   StarRating,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 ```
 
 #### ArticleCard
@@ -1842,11 +1842,11 @@ Blog/article kartları için:
 
 ```tsx
 <ArticleCard
-  title="Building with Poyraz UI"
+  title="Building with Drape UI"
   description="Soft glass component sistemi."
   image="/cover.png"
   category="Design"
-  href="/blog/poyraz-ui"
+  href="/blog/drape-ui"
 />
 ```
 
@@ -1990,7 +1990,7 @@ import {
   NavbarMobileDrillPanel,
   NavbarSearch,
   NavbarDivider,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 ```
 
 Basit kullanım:
@@ -2050,7 +2050,7 @@ import {
   SidebarSubMenu,
   SidebarSubMenuItem,
   SidebarUserProfile,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 ```
 
 Kullanım:
@@ -2125,7 +2125,7 @@ import {
   FooterApp,
   FooterAppLink,
   FooterNewsletter,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 ```
 
 Kullanım:
@@ -2134,7 +2134,7 @@ Kullanım:
 <Footer variant="minimal">
   <FooterGrid>
     <FooterBrand>
-      <FooterHeading>Poyraz UI</FooterHeading>
+      <FooterHeading>Drape UI</FooterHeading>
       <FooterDescription>Soft glass component system.</FooterDescription>
     </FooterBrand>
     <FooterSection>
@@ -2177,7 +2177,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { AnnouncementBar } from "poyraz-ui/organisms";
+import { AnnouncementBar } from "@drapeui/core/organisms";
 ```
 
 Kullanım:
@@ -2216,7 +2216,7 @@ AI önerisi:
 Import:
 
 ```tsx
-import { DataTable, DataTableCore, type DataTableColumnDef } from "poyraz-ui/organisms";
+import { DataTable, DataTableCore, type DataTableColumnDef } from "@drapeui/core/organisms";
 ```
 
 Kullanım:
@@ -2343,7 +2343,7 @@ pnpm dlx shadcn@latest add @poyraz/dashboard-shell-block
 ### 13.1. Landing hero
 
 ```tsx
-import { Button, ButtonIcon, ButtonLabel, Card, TextEffect, Typography } from "poyraz-ui/atoms";
+import { Button, ButtonIcon, ButtonLabel, Card, TextEffect, Typography } from "@drapeui/core/atoms";
 
 export function Hero() {
   return (
@@ -2378,7 +2378,7 @@ export function Hero() {
 ### 13.2. Dashboard card grid
 
 ```tsx
-import { StatsCard } from "poyraz-ui/molecules";
+import { StatsCard } from "@drapeui/core/molecules";
 
 <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
   <StatsCard label="Revenue" value="$56,000" trend="up" trendValue="+12.5%" />
@@ -2391,8 +2391,8 @@ import { StatsCard } from "poyraz-ui/molecules";
 ### 13.3. Settings form
 
 ```tsx
-import { Button, Input, Switch, Label } from "poyraz-ui/atoms";
-import { Card, CardContent, CardHeader, CardTitle } from "poyraz-ui/atoms";
+import { Button, Input, Switch, Label } from "@drapeui/core/atoms";
+import { Card, CardContent, CardHeader, CardTitle } from "@drapeui/core/atoms";
 
 <Card>
   <CardHeader>
@@ -2424,8 +2424,8 @@ import {
   CommandPaletteGroup,
   CommandPaletteItem,
   CommandPaletteEmpty,
-} from "poyraz-ui/molecules";
-import { Button } from "poyraz-ui/atoms";
+} from "@drapeui/core/molecules";
+import { Button } from "@drapeui/core/atoms";
 
 <CommandPalette>
   <CommandPaletteTrigger asChild>
@@ -2456,7 +2456,7 @@ AI şu kurallara uymalı:
 - Placeholder’ı label yerine kullanma.
 - Toast ile kritik bilgiyi tek başına verme; gerekiyorsa inline feedback de göster.
 - Focus ring’i custom classlarla silme.
-- Dropdown/Select/Tabs gibi davranışlı elementlerde Radix tabanlı poyraz-ui componentlerini kullan.
+- Dropdown/Select/Tabs gibi davranışlı elementlerde Radix tabanlı @drapeui/core componentlerini kullan.
 - Keyboard navigation’ı bozacak wrapper yapıları kurma.
 - Disabled/loading state’leri prop üzerinden ver.
 
@@ -2503,7 +2503,7 @@ Kullanıcı şunu isterse:
 
 AI şunları yapmamalı:
 
-- Poyraz UI componenti varken sıfırdan custom Dropdown/Dialog/Tabs yazmamalı.
+- Drape UI componenti varken sıfırdan custom Dropdown/Dialog/Tabs yazmamalı.
 - `div` ile button gibi davranan element yapmamalı.
 - Focus outline/ring’i silmemeli.
 - Hard-coded dark/light renkleri çoğaltmamalı.
@@ -2520,16 +2520,16 @@ AI şunları yapmamalı:
 Aşağıdaki prompt’u başka bir projede AI’a verebilirsin:
 
 ```md
-Bu projede poyraz-ui kullanarak UI geliştir.
+Bu projede @drapeui/core kullanarak UI geliştir.
 
 Kurulum:
-- Eğer yoksa `poyraz-ui@3` kur.
-- Global CSS içinde `@import "poyraz-ui/preset.css";` olduğundan emin ol.
+- Eğer yoksa `@drapeui/core@3` kur.
+- Global CSS içinde `@import "@drapeui/core/preset.css";` olduğundan emin ol.
 
 Import:
-- Atoms: `poyraz-ui/atoms`
-- Molecules: `poyraz-ui/molecules`
-- Organisms: `poyraz-ui/organisms`
+- Atoms: `@drapeui/core/atoms`
+- Molecules: `@drapeui/core/molecules`
+- Organisms: `@drapeui/core/organisms`
 
 Tasarım dili:
 - Minimal, soft, hafif rounded, clean border, gölgesiz veya çok düşük gölgeli.
@@ -2567,10 +2567,10 @@ Her componenti erişilebilir ve responsive kur.
 ## 18. Minimal starter örneği
 
 ```tsx
-import "poyraz-ui/preset.css";
+import "@drapeui/core/preset.css";
 
-import { Button, ButtonIcon, ButtonLabel, Card, CardContent, Typography } from "poyraz-ui/atoms";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
+import { Button, ButtonIcon, ButtonLabel, Card, CardContent, Typography } from "@drapeui/core/atoms";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 
 export default function Page() {
   return (
@@ -2578,7 +2578,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl space-y-8 px-6 py-12">
         <div className="space-y-3">
           <Typography variant="h1" component="h1">
-            Poyraz UI Starter
+            Drape UI Starter
           </Typography>
           <Typography variant="lead" className="text-muted-foreground">
             Minimal, soft ve token bazlı React arayüzü.
@@ -2707,10 +2707,10 @@ pnpm dlx shadcn@latest add @poyraz/brand-hero-block
 
 ## 20. Son kontrol listesi
 
-Başka projede poyraz-ui kullanırken AI şu checklist’i uygulamalı:
+Başka projede @drapeui/core kullanırken AI şu checklist’i uygulamalı:
 
-- [ ] `poyraz-ui@3` kurulu mu?
-- [ ] `@import "poyraz-ui/preset.css";` global CSS’te var mı?
+- [ ] `@drapeui/core@3` kurulu mu?
+- [ ] `@import "@drapeui/core/preset.css";` global CSS’te var mı?
 - [ ] Componentler doğru entry point’ten import ediliyor mu?
 - [ ] Tasarım semantic tokenlarla mı kurulmuş?
 - [ ] Button effectleri prop ile mi verilmiş?
